@@ -16,12 +16,13 @@ grouped by dated development era rather than by version.
 - `WS2812B_4020_RGB_LED` (Worldsemi WS2812B-4020, side-emitting addressable RGB LED,
   3.98 x 1.7 mm, 2.0 mm high) in `KMLib_IC_Digital`, with its `KMLib_IC_SMD` footprint
   `WS2812B-4020`. Pins follow the Worldsemi sheet (p.2): 1 DIN, 2 VDD, 3 DOUT, 4 VSS,
-  not the 5050's order. Pads are 0.42 x 1.3 mm at 0.85 mm pitch (p.2). The sheet does not
-  dimension the pad row from the emitting face; scaled from its p.2 drawing, the pads run
-  0.81 to 2.11 mm behind it. The origin is the body centre, 0.85 mm behind the emitting
-  face; at rotation 0 the face points +x and pin 1 is toward +y. The face-to-pad distance
-  is to be confirmed against the English sheet, and OPSCO SK6812SIDE-A is to be checked
-  before it is fitted to the same land. No 3D model yet.
+  not the 5050's order. Pads are 0.42 x 1.3 mm at 0.85 mm pitch (p.2). Neither the
+  English nor the Chinese sheet dimensions the pad row from the emitting face; both p.2
+  drawings scale to 0.81 to 2.11 mm behind it. The origin is the body centre, 0.85 mm
+  behind the emitting face; at rotation 0 the face points +x and pin 1 is toward +y. OPSCO
+  SK6812SIDE-A has the same pin order but does not fit this land: its recommended pads
+  (SK6812SIDE-A-012 Rev B2, section 6) are 0.45 to 0.7 mm wide on uneven centres, 0.02 to
+  0.34 mm from these. No 3D model yet.
 - `BQ7791501PWR_Battery_Protector` (TI BQ77915, 3- to 5-series Li-ion primary protector
   with low-side CHG/DSG drivers and cell balancing; the 01 variant trips OV at 4.25 V and
   UV at 2.8 V) in `KMLib_IC_Power`, for the Slice_SOLR cell protection. Pins follow TI
