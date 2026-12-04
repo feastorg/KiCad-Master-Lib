@@ -13,6 +13,26 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `WS2812B_4020_RGB_LED` (Worldsemi WS2812B-4020, side-emitting addressable RGB LED,
+  3.98 x 1.7 mm, 2.0 mm high) in `KMLib_IC_Digital`, with its `KMLib_IC_SMD` footprint
+  `WS2812B-4020`. Pins follow the Worldsemi sheet (p.2): 1 DIN, 2 VDD, 3 DOUT, 4 VSS,
+  not the 5050's order. Pads are 0.42 x 1.3 mm at 0.85 mm pitch (p.2). Neither the
+  English nor the Chinese sheet dimensions the pad row from the emitting face; both p.2
+  drawings scale to 0.81 to 2.11 mm behind it. The origin is the body centre, 0.85 mm
+  behind the emitting face; at rotation 0 the face points +x and pin 1 is toward +y. OPSCO
+  SK6812SIDE-A has the same pin order but does not fit this land: its recommended pads
+  (SK6812SIDE-A-012 Rev B2, section 6) are 0.45 to 0.7 mm wide on uneven centres, 0.02 to
+  0.34 mm from these. No 3D model yet.
+- `SK6812SIDE-A_RGB_LED` (OPSCO SK6812SIDE-A, side-emitting addressable RGB LED, 4.0 x
+  1.6 mm, 2.0 mm high, VDD 3.7 to 5.5 V) in `KMLib_IC_Digital`, the second source for
+  `WS2812B_4020_RGB_LED`, with its own `KMLib_IC_SMD` footprint `SK6812SIDE-A`. Pins
+  follow SK6812SIDE-A-012 Rev B2 section 5: 1 DIN, 2 VDD, 3 DOUT, 4 GND. Pads follow the
+  section 6 recommended land: 1.2 mm long; 0.55, 0.7, 0.45 and 0.55 mm wide, with 0.5,
+  0.45 and 0.5 mm gaps, and a wing on pins 1 and 4 that widens each to 1.0 mm. The land
+  is 4.6 mm long against the WS2812B-4020's 3.0 mm, so the courtyard is 5.1 mm along the
+  edge, not 4.5 mm. The emitting face sits at x +0.85, as on `WS2812B-4020`, so either
+  part goes at the same position with the face in the same place; the 1.6 mm body puts
+  the origin 0.05 mm behind its centre. No 3D model yet.
 - `BQ7791501PWR_Battery_Protector` (TI BQ77915, 3- to 5-series Li-ion primary protector
   with low-side CHG/DSG drivers and cell balancing; the 01 variant trips OV at 4.25 V and
   UV at 2.8 V) in `KMLib_IC_Power`, for the Slice_SOLR cell protection. Pins follow TI
