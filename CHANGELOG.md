@@ -13,6 +13,10 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `KMLib_Proto:Grid_TH_SquarePad_4x3_2.54mm`, a 4-row by 3-column prototyping grid: the
+  `4x4` grid without its +x column, same 1.7 mm square pads, 1.0 mm drills and 2.54 mm
+  pitch, pads 1 to 9 where the `4x4` has them and 10 to 12 along the origin row. For a
+  board where a fourth column would reach a keep-out.
 - `WS2812B_4020_RGB_LED` (Worldsemi WS2812B-4020, side-emitting addressable RGB LED,
   3.98 x 1.7 mm, 2.0 mm high) in `KMLib_IC_Digital`, with its `KMLib_IC_SMD` footprint
   `WS2812B-4020`. Pins follow the Worldsemi sheet (p.2): 1 DIN, 2 VDD, 3 DOUT, 4 VSS,
