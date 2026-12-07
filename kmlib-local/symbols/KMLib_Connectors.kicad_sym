@@ -983,7 +983,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "PCB terminal block, nominal current: 24 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm?, Number of potentials: 1, Number of rows: 1, Number of positions per row: 1, product range: SPT 2,5/..-H, pitch: 5 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 ?, color: green, Pin layout: Linear double pinning, Solder pin [P]: 2.5 mm, type of packaging: packed in cardboard"
+		(property "Description" "PCB terminal block, nominal current: 24 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm2, Number of potentials: 1, Number of rows: 1, Number of positions per row: 1, product range: SPT 2,5/..-H, pitch: 5 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 deg, color: green, Pin layout: Linear pinning, Solder pin [P]: 2.5 mm, number of solder pins per potential: 2, type of packaging: packed in cardboard"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1081,7 +1081,7 @@
 		(symbol "1751066_Term_PressFit_1x01_5mm_Phoenix_Contact_1_1"
 			(rectangle
 				(start 5.08 2.54)
-				(end 15.24 -5.08)
+				(end 15.24 -2.54)
 				(stroke
 					(width 0.254)
 					(type default)

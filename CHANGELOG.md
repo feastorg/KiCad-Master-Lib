@@ -129,7 +129,10 @@ grouped by dated development era rather than by version.
   of the one potential were pads 1 and 2, so a board had to join them itself or leave one
   with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has
   one pin. The symbol's Height reads 16 mm (Phoenix: H 16, L 14.4; it read 14.4), and its
-  Datasheet is the same Phoenix page as the footprint's.
+  Datasheet is the same Phoenix page as the footprint's. Its Description read "Linear
+  double pinning", "2.5 mm?" and "0 ?"; it now follows Phoenix's catalog text (data sheet
+  p. 1): "Linear pinning", "2.5 mm2", "0 deg", and "number of solder pins per potential:
+  2". The symbol body is one pin high (y +2.54 to -2.54), not two.
 - `03154311010` (Amphenol 031-5431-1010, BNC right-angle jack, isolated) in
   `KMLib_Connectors`: fork-pin hole MH2 sat at x -7.62, so the two Ø2 holes were 12.7 mm
   apart; Amphenol drawing 31-5431-1010 rev E puts them 10.16 mm apart, ±5.08 mm about the
