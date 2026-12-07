@@ -117,6 +117,11 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `1751066` (Phoenix Contact SPT 2,5/ 1-H-5,0) in `KMLib_Connectors`: the two solder pins
+  of the one potential were pads 1 and 2, so a board had to join them itself or leave one
+  with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has
+  one pin. The symbol's Height reads 16 mm (Phoenix: H 16, L 14.4; it read 14.4), and its
+  Datasheet is the same Phoenix page as the footprint's.
 - `03154311010` (Amphenol 031-5431-1010, BNC right-angle jack, isolated) in
   `KMLib_Connectors`: fork-pin hole MH2 sat at x -7.62, so the two Ø2 holes were 12.7 mm
   apart; Amphenol drawing 31-5431-1010 rev E puts them 10.16 mm apart, ±5.08 mm about the

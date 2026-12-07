@@ -971,7 +971,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "http://www.phoenixcontact.com/gb/produkte/1751066"
+		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1751066"
 			(at 16.51 -194.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -994,7 +994,7 @@
 				)
 			)
 		)
-		(property "Height" "14.4"
+		(property "Height" "16"
 			(at 16.51 -394.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1091,7 +1091,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -2.54 0)
+				(at 0 0 0)
 				(length 5.08)
 				(name "1"
 					(effects
@@ -1101,24 +1101,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 0 0)
-				(length 5.08)
-				(name "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
