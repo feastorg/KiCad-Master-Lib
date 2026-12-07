@@ -26,7 +26,11 @@ grouped by dated development era rather than by version.
   behind the emitting face; at rotation 0 the face points +x and pin 1 is toward +y. OPSCO
   SK6812SIDE-A has the same pin order but does not fit this land: its recommended pads
   (SK6812SIDE-A-012 Rev B2, section 6) are 0.45 to 0.7 mm wide on uneven centres, 0.02 to
-  0.34 mm from these. No 3D model yet.
+  0.34 mm from these. The 3D model `IC_SMD.3dshapes/WS2812B-4020.step` is a plain box:
+  the body 1.7 x 3.98 mm and 2.0 mm high (G, the emitting face's short side in the p.2
+  front view, so height above the board for this side-emitting part), x -0.85 to +0.85
+  about the origin, and four 0.3 x 0.1 mm lead tabs on the pad centres, 0.15 mm out of
+  the back face.
 - `SK6812SIDE-A_RGB_LED` (OPSCO SK6812SIDE-A, side-emitting addressable RGB LED, 4.0 x
   1.6 mm, 2.0 mm high, VDD 3.7 to 5.5 V) in `KMLib_IC_Digital`, the second source for
   `WS2812B_4020_RGB_LED`, with its own `KMLib_IC_SMD` footprint `SK6812SIDE-A`. Pins
