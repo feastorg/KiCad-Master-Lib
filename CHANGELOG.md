@@ -26,7 +26,11 @@ grouped by dated development era rather than by version.
   behind the emitting face; at rotation 0 the face points +x and pin 1 is toward +y. OPSCO
   SK6812SIDE-A has the same pin order but does not fit this land: its recommended pads
   (SK6812SIDE-A-012 Rev B2, section 6) are 0.45 to 0.7 mm wide on uneven centres, 0.02 to
-  0.34 mm from these. No 3D model yet.
+  0.34 mm from these. The 3D model `IC_SMD.3dshapes/WS2812B-4020.step` is a plain box:
+  the body 1.7 x 3.98 mm and 2.0 mm high (G, the emitting face's short side in the p.2
+  front view, so height above the board for this side-emitting part), x -0.85 to +0.85
+  about the origin, and four 0.3 x 0.1 mm lead tabs on the pad centres, 0.15 mm out of
+  the back face.
 - `SK6812SIDE-A_RGB_LED` (OPSCO SK6812SIDE-A, side-emitting addressable RGB LED, 4.0 x
   1.6 mm, 2.0 mm high, VDD 3.7 to 5.5 V) in `KMLib_IC_Digital`, the second source for
   `WS2812B_4020_RGB_LED`, with its own `KMLib_IC_SMD` footprint `SK6812SIDE-A`. Pins
@@ -129,7 +133,10 @@ grouped by dated development era rather than by version.
   of the one potential were pads 1 and 2, so a board had to join them itself or leave one
   with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has
   one pin. The symbol's Height reads 16 mm (Phoenix: H 16, L 14.4; it read 14.4), and its
-  Datasheet is the same Phoenix page as the footprint's.
+  Datasheet is the same Phoenix page as the footprint's. Its Description read "Linear
+  double pinning", "2.5 mm?" and "0 ?"; it now follows Phoenix's catalog text (data sheet
+  p. 1): "Linear pinning", "2.5 mm2", "0 deg", and "number of solder pins per potential:
+  2". The symbol body is one pin high (y +2.54 to -2.54), not two.
 - `03154311010` (Amphenol 031-5431-1010, BNC right-angle jack, isolated) in
   `KMLib_Connectors`: fork-pin hole MH2 sat at x -7.62, so the two Ø2 holes were 12.7 mm
   apart; Amphenol drawing 31-5431-1010 rev E puts them 10.16 mm apart, ±5.08 mm about the
