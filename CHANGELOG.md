@@ -49,6 +49,14 @@ grouped by dated development era rather than by version.
   different pads by resistance (doc 30122, Dimensions table): 1.65 x 1.93 mm pads 1.80 mm
   apart for 6-50 mOhm, 1.78 x 1.93 mm pads 1.55 mm apart for 2-5.9 mOhm. KiCad's stock
   1206 pads are 1.125 x 1.75 mm. Body, fab outline and 3D model are the stock 1206's.
+- `L_Radial_D27.9mm_P19.56mm_Bourns_1130` in `KMLib_Passives_THT`: Bourns 1130 series
+  radial high-current choke, for the parts with lead spacing C = 0.77 in (19.558 mm),
+  1130-151K to 1130-821K. From the Bourns 1130 data sheet (REV. 05/08, p. 1, outline
+  drawing and table): body 1.1 in (27.94 mm) max across, 0.84 in (21.34 mm) high; lead
+  diameter D 0.032 to 0.045 in over those parts, 0.040 in (1.02 mm) on 1130-221K. Drill
+  1.4 mm on 3.6 mm pads; body outline on F.Fab at the 27.94 mm diameter, F.SilkS 0.11 mm
+  outside it, round courtyard 0.28 mm outside it. KiCad's nearest stock footprint,
+  `L_Radial_D27.9mm_P19.05mm_Vishay_IHB-3`, is 0.51 mm short. No 3D model yet.
 - `1990973` (Phoenix Contact SPT 2,5/ 2-H-5,0, 2-position push-in terminal block, 5 mm
   pitch, 24 A, horizontal wire entry) in `KMLib_Connectors`, with its footprint. Same
   geometry as `1751066`, one position wider: body 11.4 x 14.4 mm, two 1.2 mm solder pins
@@ -117,6 +125,11 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `1751066` (Phoenix Contact SPT 2,5/ 1-H-5,0) in `KMLib_Connectors`: the two solder pins
+  of the one potential were pads 1 and 2, so a board had to join them itself or leave one
+  with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has
+  one pin. The symbol's Height reads 16 mm (Phoenix: H 16, L 14.4; it read 14.4), and its
+  Datasheet is the same Phoenix page as the footprint's.
 - `03154311010` (Amphenol 031-5431-1010, BNC right-angle jack, isolated) in
   `KMLib_Connectors`: fork-pin hole MH2 sat at x -7.62, so the two Ø2 holes were 12.7 mm
   apart; Amphenol drawing 31-5431-1010 rev E puts them 10.16 mm apart, ±5.08 mm about the

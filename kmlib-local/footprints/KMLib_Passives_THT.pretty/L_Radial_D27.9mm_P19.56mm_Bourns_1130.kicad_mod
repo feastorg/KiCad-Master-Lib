@@ -1,0 +1,116 @@
+(footprint "L_Radial_D27.9mm_P19.56mm_Bourns_1130"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Bourns 1130 series high-current choke, radial, vertical; lead spacing C 0.77 in (19.558 mm), the 1130-151K to 1130-821K parts; body diameter 1.1 in (27.94 mm) max, height 0.84 in (21.34 mm) max; drill 1.4 mm for leads 0.032 to 0.045 in (0.81 to 1.14 mm), 1130-221K 0.040 in (1.02 mm); https://www.bourns.com/docs/Product-Datasheets/1130_series.pdf")
+	(tags "Inductor Choke Radial Bourns 1130 pitch 19.56mm diameter 27.9mm")
+	(property "Reference" "L**"
+		(at 9.779 -15.3 0)
+		(layer "F.SilkS")
+		(uuid "9b646e24-7319-4968-a36b-72f57ed57306")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Radial_D27.9mm_P19.56mm_Bourns_1130"
+		(at 9.779 15.3 0)
+		(layer "F.Fab")
+		(uuid "e2282ad1-c8c4-41b5-b16a-a051a65f04a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/1130_series.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c3593a3d-c997-4fd7-8a07-5993bd9b6143")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Bourns 1130 series radial high-current choke, 19.56 mm lead spacing"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27e58b73-5e11-4ca0-bf9a-8e89dd072fa4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 9.779 0)
+		(end 23.859 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "0496564d-431a-4090-9528-7cfb69722a98")
+	)
+	(fp_circle
+		(center 9.779 0)
+		(end 24.029 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9349098d-563b-4308-bfda-f64a0949facd")
+	)
+	(fp_circle
+		(center 9.779 0)
+		(end 23.749 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ed7f2a83-4661-46db-a50a-714707f0823b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 9.779 0 0)
+		(layer "F.Fab")
+		(uuid "3da2c2ec-f435-489f-b4e9-24e67e885e56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3.6 3.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "edc28536-e7e5-442e-a5c5-e94d72073789")
+	)
+	(pad "2" thru_hole circle
+		(at 19.558 0)
+		(size 3.6 3.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "88b365cf-4df3-4ae3-83ba-0308a1780cb4")
+	)
+	(embedded_fonts no)
+)

@@ -104,7 +104,7 @@
 		(remove_unused_layers no)
 		(uuid "79da66a8-91c6-44fc-9343-6ac4fe4ed5c5")
 	)
-	(pad "2" thru_hole circle
+	(pad "1" thru_hole circle
 		(at 0 -8.2)
 		(size 2.4 2.4)
 		(drill 1.2)
