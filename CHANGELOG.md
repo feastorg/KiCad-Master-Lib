@@ -117,6 +117,13 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `03154311010` (Amphenol 031-5431-1010, BNC right-angle jack, isolated) in
+  `KMLib_Connectors`: fork-pin hole MH2 sat at x -7.62, so the two Ø2 holes were 12.7 mm
+  apart; Amphenol drawing 31-5431-1010 rev E puts them 10.16 mm apart, ±5.08 mm about the
+  signal pin. MH2 is now at (-5.08, -5.08). The body outline, courtyard, reference text
+  and 3D model were also centred 1.27-1.5 mm towards the ground pin; the drawing's 14.5 mm
+  body is symmetric about the signal pin, and they now are too. Pads 1, G1 and MH1 are
+  unchanged.
 - `POWERPAK_SO-8_DUAL_VIS` (SI7288DP) in `KMLib_IC_SMD`: the two drain paddles were
   net-less `fp_poly` copper, not pads, so a placed part showed shorting, clearance and
   solder-mask-bridge errors against its own drain pins and the paddles could take no net.
