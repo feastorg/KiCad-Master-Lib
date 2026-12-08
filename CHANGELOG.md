@@ -102,6 +102,9 @@ grouped by dated development era rather than by version.
 
 ### Changed
 
+- `KMLib_Mounting:Thermal_Pad` is excluded from position files: it is a copper heatsink land
+  with no part placed on it, so pick-and-place and the case build's part-height check
+  skip it.
 - `SparkFun-KiCad-Libraries` synced `2423e36a` → `5741e46f` (44 upstream commits): symbols
   reformatted for KiCad 10, MicroMod moved out of its own symbol library (the
   `SparkFun-MicroMod` nickname is gone from `kmlib.sym-lib-table`; no board used it),
