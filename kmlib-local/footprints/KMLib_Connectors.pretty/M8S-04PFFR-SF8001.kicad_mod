@@ -1,0 +1,228 @@
+(footprint "M8S-04PFFR-SF8001"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Amphenol LTW M8S-04PFFR-SF8001, M8 A-coded 4-pin female receptacle, metal shield and ground strap, right angle PCB, front panel nut. Second source with the same hole layout: binder 86 6618 1121 00004 (series 718). Signal holes 1.3 mm per drawing M8S-XXPFFR-SF8001 rev D (pins 1 and 3 3.4 mm apart, pins 2 and 4 2.15 mm apart, 1.95 mm behind them). Each ground leg, both pad 5, is a plated 0.8 x 3.1 mm slot with its long axis along the mating axis, in place of the drawing's 3.0 mm hole: the leg is a forked 0.30 mm sheet, 2.74 mm long at the board top and 3.30 mm across its barbs, so the slot keeps 0.13 mm clear of the leg through the board and squeezes the barbs 0.10 mm per side (0.15 in the 3.0 mm hole). Slots 12.5 mm apart, 0.45 mm behind the pin 1/3 row, and mating face 18.15 mm in front of them (-Y), axis 6.3 mm above the board, all from LTW's 3D model (the drawing gives 0.5 mm); binder's legs are not dimensioned, check them against the slot; https://amphenolltw.com/product-info/M-Series/M-Series.M8/M8S-04PFFR-SF8001.html")
+	(tags "Connector M8 circular 4 pin female A-coded shielded right angle Amphenol LTW binder 718")
+	(property "Reference" "REF**"
+		(at 0 3.9 0)
+		(layer "F.SilkS")
+		(uuid "217c81ec-6026-4e76-8301-7b6058f9362f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M8S-04PFFR-SF8001"
+		(at 0 5.3 0)
+		(layer "F.Fab")
+		(uuid "c82e810b-74b6-4baf-a4f2-f66c46e22ad1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://amphenolltw.com/product-info/M-Series/M-Series.M8/M8S-04PFFR-SF8001.html"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97a7c370-e6fd-4581-8758-ad4e1c070075")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Amphenol LTW M8 A-coded 4-pin female shielded right-angle PCB receptacle"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b39c269-7530-468a-9fd5-138ac8d566fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts (xy 4.45 -18.15) (xy 4.45 -16.95) (xy 4.5 -16.95) (xy 4.5 -11.35) (xy 6.35 -11.35) (xy 6.35 -9.35) (xy 5.74 -9.35) (xy 5.74 -8.15) (xy 6 -8.15) (xy 6 -6.15) (xy 6.4 -6.15) (xy 6.4 1.65) (xy -6.4 1.65) (xy -6.4 -6.15) (xy -6 -6.15) (xy -6 -8.15) (xy -5.74 -8.15) (xy -5.74 -9.35) (xy -6.35 -9.35) (xy -6.35 -11.35) (xy -4.5 -11.35) (xy -4.5 -16.95) (xy -4.45 -16.95) (xy -4.45 -18.15))
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2bcbee11-370c-408e-a756-6ac33a760bd5")
+	)
+	(fp_line
+		(start -1.7 -2)
+		(end -2.7 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "617e35ef-80b6-46db-8dba-79be60263bea")
+	)
+	(fp_line
+		(start -2.7 -2)
+		(end -2.7 -0.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60a2bb36-623d-45b3-8407-5e6e5e7c38b1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -3.2 0)
+		(layer "F.Fab")
+		(uuid "f8d2cc87-08c3-417d-b37d-2c613cf674ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -6.51 -6.26)
+		(end 6.51 -6.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e5698827-146f-4410-b54e-58953abfe542")
+	)
+	(fp_line
+		(start -6.51 -6.26)
+		(end -6.51 -2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3789efa-c8d2-41d6-b082-9984a800f635")
+	)
+	(fp_line
+		(start 6.51 -6.26)
+		(end 6.51 -2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b531feeb-38fd-477a-88d8-0bc1adfd2e0a")
+	)
+	(fp_line
+		(start -5.3 1.76)
+		(end -2.3 1.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f42224a2-f8bb-4d02-9653-aea8df33ef47")
+	)
+	(fp_line
+		(start 5.3 1.76)
+		(end 2.3 1.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbbb5fae-648e-4c74-bdd7-e35cc4dffa0f")
+	)
+	(fp_circle
+		(center -3.05 -0.45)
+		(end -2.9 -0.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "70bbb496-2179-4ef0-8b35-640fedf59f27")
+	)
+	(fp_poly
+		(pts (xy -6.65 -18.4) (xy 6.65 -18.4) (xy 6.65 -2.1) (xy 7.2 -2.1) (xy 7.2 2.1) (xy 2.175 2.1) (xy 2.175 2.6) (xy -2.175 2.6) (xy -2.175 2.1) (xy -7.2 2.1) (xy -7.2 -2.1) (xy -6.65 -2.1))
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6973abad-00c3-440a-98aa-6f9d174ef2da")
+	)
+	(pad "1" thru_hole roundrect
+		(at -1.7 -0.45)
+		(size 1.7 1.7)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(roundrect_rratio 0.25)
+		(remove_unused_layers no)
+		(uuid "3d277316-df7d-453a-96c8-c9436c879723")
+	)
+	(pad "2" thru_hole circle
+		(at -1.075 1.5)
+		(size 1.7 1.7)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "24b3c9ed-8654-467b-88a5-bb15759e5945")
+	)
+	(pad "3" thru_hole circle
+		(at 1.7 -0.45)
+		(size 1.7 1.7)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8aaf4786-dd52-4947-9222-8a282a42437d")
+	)
+	(pad "4" thru_hole circle
+		(at 1.075 1.5)
+		(size 1.7 1.7)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1d9c5aac-f861-48f3-b0d7-5cd00f87419a")
+	)
+	(pad "5" thru_hole oval
+		(at -6.25 0)
+		(size 1.4 3.7)
+		(drill oval 0.8 3.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "43e0cde2-28e2-4293-b18f-411b4abc9c7e")
+	)
+	(pad "5" thru_hole oval
+		(at 6.25 0)
+		(size 1.4 3.7)
+		(drill oval 0.8 3.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "456fd642-5fec-47f1-9e82-01d5721a8730")
+	)
+	(embedded_fonts no)
+	(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/M8S-04PFFR-SF8001.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
