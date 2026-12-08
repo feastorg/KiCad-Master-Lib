@@ -148,7 +148,7 @@
 		(uuid "d78a7ded-2325-474c-a1e7-3a4d575f318b")
 	)
 	(embedded_fonts no)
-	(model "${KMLIB_LOCAL}/3dmodels/Sensor.3dshapes/MQ-xx_Winsen_6pin.step"
+	(model "${KMLIB_LOCAL}/3dmodels/Sensors.3dshapes/MQ-xx_Winsen_6pin.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -13,11 +13,11 @@ grouped by dated development era rather than by version.
 
 ### Added
 
-- `KMLib_Sensor`, a new footprint library, with `MQ-xx_Winsen_6pin`: a generic 6-pin
+- `KMLib_Sensors`, a new footprint library, with `MQ-xx_Winsen_6pin`: a generic 6-pin
   Winsen/Hanwei MQ-xx gas sensor. Pads, courtyard and fab are KiCad's stock `Sensor:MQ-6`
   (six 2.0 mm pads, 1.0 mm drill, on a 9.5 mm circle about (3.36, 3.36); 19 mm base).
   Datasheet: https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf. Its 3D model
-  `Sensor.3dshapes/MQ-xx_Winsen_6pin.step` is built from the Hanwei MQ-4 drawing: a
+  `Sensors.3dshapes/MQ-xx_Winsen_6pin.step` is built from the Hanwei MQ-4 drawing: a
   19 mm base 5.5 mm high, a mesh cap tapering from 16.4 to 13.2 mm up to 16.0 mm above
   the board, and six 1.0 mm pins 7.0 mm long on the pad centres; bounding box 19.0 x 19.0
   x 23.0 mm (z -7.0 to 16.0). `kmlib.fp-lib-table` lists the new library.

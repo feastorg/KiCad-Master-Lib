@@ -52,7 +52,7 @@ The `kmlib-local/` folder contains FEAST's custom KiCad libraries. Components ar
 | **Connectors**       | Headers, JST, USB, terminals                                        |
 | **Switches**         | Tactile, rotary, DIP switches                                       |
 | **Relays**           | Signal and power relays                                             |
-| **Sensor**           | Gas and environmental sensors                                       |
+| **Sensors**          | Gas and environmental sensors                                       |
 | **TestPoints**       | Various test point footprints                                       |
 | **Mounting**         | Mounting holes, standoffs                                           |
 | **Proto**            | Prototyping footprints for hand soldering and testing               |
