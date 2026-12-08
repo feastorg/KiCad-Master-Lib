@@ -3940,7 +3940,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "M8AS-04PFFR-SF8001"
+	(symbol "M8S-04PFFR-SF8001"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3957,7 +3957,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "M8AS-04PFFR-SF8001"
+		(property "Value" "M8S-04PFFR-SF8001"
 			(at 0 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3968,7 +3968,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "KMLib_Connectors:M8AS-04PFFR-SF8001"
+		(property "Footprint" "KMLib_Connectors:M8S-04PFFR-SF8001"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3980,7 +3980,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://amphenolltw.com/product-info/M-Series/M-Series.GuidedM8/M8AS-04PFFR-SF8001.html"
+		(property "Datasheet" "https://amphenolltw.com/product-info/M-Series/M-Series.M8/M8S-04PFFR-SF8001.html"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3992,7 +3992,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "Amphenol LTW M8AS-04PFFR-SF8001: M8 4-pin female receptacle, metal shielded, right angle PCB, front panel nut, IP68 unmated, 3 A, 60 V DC. Pin 5 is the shield bracket (both pegs)."
+		(property "Description" "Amphenol LTW M8S-04PFFR-SF8001: M8 A-coded 4-pin female receptacle, metal shield and ground strap, right angle PCB, front panel nut, IP68 unmated. Second source: binder 86 6618 1121 00004. Pin 5 is the ground strap (both legs)."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4003,7 +4003,7 @@
 				)
 			)
 		)
-		(property "Height" "12.65"
+		(property "Height" "12.6"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4027,7 +4027,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "M8AS-04PFFR-SF8001"
+		(property "Manufacturer_Part_Number" "M8S-04PFFR-SF8001"
 			(at 0 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4039,7 +4039,7 @@
 				(justify left top)
 			)
 		)
-		(symbol "M8AS-04PFFR-SF8001_1_1"
+		(symbol "M8S-04PFFR-SF8001_1_1"
 			(rectangle
 				(start 5.08 2.54)
 				(end 12.7 -10.16)

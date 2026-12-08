@@ -13,21 +13,27 @@ grouped by dated development era rather than by version.
 
 ### Added
 
-- `M8AS-04PFFR-SF8001` (Amphenol LTW Guided M8, 4-pin female receptacle, metal shielded,
-  right-angle PCB, panel nut; 3 A, 60 V DC, IP68 unmated) in `KMLib_Connectors`, with its
-  footprint and a 3D model. Holes follow drawing M8AS-XXPFFR-SF8001 rev D, sheet 2 (4P
-  layout): 1.3 mm holes, pins 1 and 4 3.4 mm apart and 0.5 mm in front of the peg line,
-  pins 2 and 3 2.15 mm apart and 1.95 mm behind them, and two 3.0 mm holes 12.5 mm apart
-  for the shield bracket pegs. Pin numbers follow the sheet 2 front view turned so the key
-  faces the board, as the sheet 1 front view mounts it. Both peg holes are plated pad 5,
-  the symbol's `SHIELD` pin. The origin is on the thread axis over the peg line, with the
-  mating face 18.2 mm in front of it (-Y) and the axis 6.3 mm above the board. The
-  drawing dimensions neither directly, so both come from LTW's own 3D model; the
-  drawing's 16.0 mm overall height, less 1.75 mm of tail below a 1.6 mm board and half
-  the 11.0 mm hex across its corners, gives the same 6.3 mm. The 3D model
-  `Connectors.3dshapes/M8AS-04PFFR-SF8001.step` is drawn from the drawing: barrel, hexes,
-  bracket, pins and pegs, 12.65 mm above the board. With 3.5 mm peg pads, two of these
-  sit side by side with no DRC error at 16.5 mm pitch or more.
+- `M8S-04PFFR-SF8001` (Amphenol LTW M8, A-coded 4-pin female receptacle, metal shield and
+  ground strap, right-angle PCB, panel nut; IP68 unmated) in `KMLib_Connectors`, with its
+  footprint and a 3D model. binder 86 6618 1121 00004 (series 718, DIN EN 61076-2-104) has
+  the same hole layout and pin numbering and is named in the footprint as a second source.
+  Signal holes follow drawing M8S-XXPFFR-SF8001 rev D, sheet 2 (4P layout): 1.3 mm holes,
+  pins 1 and 3 3.4 mm apart, pins 2 and 4 2.15 mm apart and 1.95 mm behind them. The two
+  ground-strap legs, both pad 5 (the symbol's `SHIELD` pin), go in plated 0.8 x 3.1 mm
+  slots with 0.3 mm rings, 12.5 mm apart, long axis along the mating axis, instead of the
+  drawing's 3.0 mm holes. Each leg is a forked, barbed 0.30 mm sheet, 2.74 mm long at the
+  board top and 3.30 mm across the barbs (measured on LTW's STEP): the slot clears it by
+  0.13 mm or more through a 1.6 mm board and squeezes the barbs 0.10 mm per side along the
+  slot, where the 3.0 mm hole squeezes them 0.15. The narrow pad lets the sockets sit at
+  15.0 mm pitch (14.1 mm minimum at 0.2 mm pad-to-pad); 3.6 mm pads on 3.0 mm holes need
+  16.3. The slots sit 0.45 mm behind the pin 1/3 row, the mating face 18.15 mm in front
+  of them (-Y) and the axis 6.3 mm above the board, all from LTW's STEP; the drawing gives
+  0.5 mm for the first and does not dimension the others. The origin is on the axis over
+  the slot line. Courtyard: body + 0.25 mm, stepped out around the slot pads and the rear
+  pin pads. The 3D model `Connectors.3dshapes/M8S-04PFFR-SF8001.step` is drawn in FreeCAD
+  from those measurements (thread, hexes, housing, strap with its forked legs, pins); LTW's
+  STEP carries no licence and is not included. binder does not dimension its shield-plate
+  legs; check them against the slot before fitting one.
 - `KMLib_Sensors`, a new footprint library, with `MQ-xx_Winsen_6pin`: a generic 6-pin
   Winsen/Hanwei MQ-xx gas sensor. Pads, courtyard and fab are KiCad's stock `Sensor:MQ-6`
   (six 2.0 mm pads, 1.0 mm drill, on a 9.5 mm circle about (3.36, 3.36); 19 mm base).
