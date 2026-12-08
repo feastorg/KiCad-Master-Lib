@@ -140,6 +140,19 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
+  offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
+  sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
+  now land on pads 1 to 5 and the body sits on the board, not 0.46 mm above it. Phoenix's
+  current STEP agrees within 0.03 mm.
+- `CUI_SJ-3524-SMT` in `KMLib_Connectors`: the courtyard ended at x 11.25 but pad 4
+  reaches x 13.6. Its right edge is now at x 13.85 (#25).
+- `1990106` in `KMLib_Connectors`: the symbol Datasheet pointed at a third-party copy; it
+  is now https://www.phoenixcontact.com/us/products/1990106 (#25).
+- `PCC-SMP-V-K_Board_Thermocouple` in `KMLib_Connectors`: MANUFACTURER and Datasheet
+  were blank. They are now "Omega" and https://assets.omega.com/spec/PCC-OST-SMP_spec.pdf,
+  and the Description notes that the orderable part number carries a pack-size suffix
+  (-5, -50 or -100) (#25).
 - `1751066` (Phoenix Contact SPT 2,5/ 1-H-5,0) in `KMLib_Connectors`: the two solder pins
   of the one potential were pads 1 and 2, so a board had to join them itself or leave one
   with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has
