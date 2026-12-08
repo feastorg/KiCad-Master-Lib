@@ -63,7 +63,7 @@
 			)
 		)
 	)
-	(attr smd exclude_from_pos_files)
+	(attr smd exclude_from_pos_files exclude_from_bom)
 	(fp_text user "Heat Sink"
 		(at 0 -6.7 0)
 		(unlocked yes)
