@@ -4005,7 +4005,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "Omega"
 			(at 0 2.286 0)
 			(show_name no)
 			(do_not_autoplace no)

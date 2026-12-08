@@ -269,7 +269,7 @@ grouped by dated development era rather than by version.
 
 ### Changed
 
-- Vendored upstream libraries synced (#4):
+- Vendored upstream libraries synced ([#4]):
   - `SparkFun-KiCad-Libraries` `42e5152f` → `2423e36a` (123 commits)
   - `OPL_Kicad_Library` `d3392376` → `b0035c51` (6 commits)
 
@@ -278,7 +278,7 @@ grouped by dated development era rather than by version.
 
 ---
 
-## 2026-07-11 — vendoring and library tables (#1)
+## 2026-07-11 — vendoring and library tables ([#1])
 
 ### Added
 
