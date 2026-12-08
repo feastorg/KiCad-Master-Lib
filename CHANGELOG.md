@@ -153,6 +153,10 @@ grouped by dated development era rather than by version.
   were blank. They are now "Omega" and https://assets.omega.com/spec/PCC-OST-SMP_spec.pdf,
   and the Description notes that the orderable part number carries a pack-size suffix
   (-5, -50 or -100) (#25).
+- `KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad`: the description read "Resistor SMD
+  0805, hand soldering" and the tags "resistor 0805". The pads and the 3D model are for
+  a 1206; the description now names the 1206 land and the through-hole annular pads
+  (#39).
 - `1751066` (Phoenix Contact SPT 2,5/ 1-H-5,0) in `KMLib_Connectors`: the two solder pins
   of the one potential were pads 1 and 2, so a board had to join them itself or leave one
   with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has

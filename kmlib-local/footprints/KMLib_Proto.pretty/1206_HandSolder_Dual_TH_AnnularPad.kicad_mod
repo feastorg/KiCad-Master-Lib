@@ -3,8 +3,8 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Resistor SMD 0805, hand soldering")
-	(tags "resistor 0805")
+	(descr "Resistor SMD 1206 (3216 Metric), hand soldering: dual 1206 land with through-hole annular pads (1.0 mm drill) at both ends, for prototyping")
+	(tags "resistor 1206 handsolder")
 	(property "Reference" "Ref**"
 		(at -3.6875 -7.9375 90)
 		(layer "F.SilkS")
