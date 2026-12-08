@@ -11,6 +11,7 @@
 	(lib (name "KMLib_Proto")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Proto.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_Proto_Decorators")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Proto_Decorators.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_Relays")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Relays.pretty")(options "")(descr "first-party"))
+	(lib (name "KMLib_Sensors")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Sensors.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_Switches")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Switches.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_TestPoints")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_TestPoints.pretty")(options "")(descr "first-party"))
 	(lib (name "OPL_Capacitor")(type "KiCad")(uri "${KICAD_MASTER_LIB}/vendor/OPL_Kicad_Library/Seeed Fusion Component Libraries for KiCad/OPL_Capacitor.pretty")(options "")(descr "vendored"))

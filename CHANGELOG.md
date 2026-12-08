@@ -13,6 +13,21 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `KMLib_Sensors`, a new footprint library, with `MQ-xx_Winsen_6pin`: a generic 6-pin
+  Winsen/Hanwei MQ-xx gas sensor. Pads, courtyard and fab are KiCad's stock `Sensor:MQ-6`
+  (six 2.0 mm pads, 1.0 mm drill, on a 9.5 mm circle about (3.36, 3.36); 19 mm base).
+  Datasheet: https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf. Its 3D model
+  `Sensors.3dshapes/MQ-xx_Winsen_6pin.step` is built from the Hanwei MQ-4 drawing: a
+  19 mm base 5.5 mm high, a mesh cap tapering from 16.4 to 13.2 mm up to 16.0 mm above
+  the board, and six 1.0 mm pins 7.0 mm long on the pad centres; bounding box 19.0 x 19.0
+  x 23.0 mm (z -7.0 to 16.0). `kmlib.fp-lib-table` lists the new library.
+- A 3D model for `1990973` (Phoenix Contact SPT 2,5/ 2-H-5,0) in `KMLib_Connectors`,
+  `Connectors.3dshapes/1990973.stp`, the path boards that place it already name (#38).
+  It is a plain box built from the Phoenix data sheet: the body 11.4 x 14.4 mm and 13.5 mm
+  installed height, on the footprint's body outline (x -2.3 to 9.1, y -10.73 to 3.67 about
+  pad 1), and four 0.8 mm square solder pins 2.5 mm long on the pad centres (5.0 mm pitch,
+  8.2 mm pin spacing). Its bounding box is 11.4 x 14.4 x 16.0 mm, Phoenix's H of 16 mm
+  including the pins. Phoenix's own model, through SamacSys, may not be redistributed.
 - `KMLib_Proto:Grid_TH_SquarePad_4x3_2.54mm`, a 4-row by 3-column prototyping grid: the
   `4x4` grid without its +x column, same 1.7 mm square pads, 1.0 mm drills and 2.54 mm
   pitch, pads 1 to 9 where the `4x4` has them and 10 to 12 along the origin row. For a
@@ -133,6 +148,23 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
+  offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
+  sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
+  now land on pads 1 to 5 and the body sits on the board, not 0.46 mm above it. Phoenix's
+  current STEP agrees within 0.03 mm.
+- `CUI_SJ-3524-SMT` in `KMLib_Connectors`: the courtyard ended at x 11.25 but pad 4
+  reaches x 13.6. Its right edge is now at x 13.85 (#25).
+- `1990106` in `KMLib_Connectors`: the symbol Datasheet pointed at a third-party copy; it
+  is now https://www.phoenixcontact.com/us/products/1990106 (#25).
+- `PCC-SMP-V-K_Board_Thermocouple` in `KMLib_Connectors`: MANUFACTURER and Datasheet
+  were blank. They are now "Omega" and https://assets.omega.com/spec/PCC-OST-SMP_spec.pdf,
+  and the Description notes that the orderable part number carries a pack-size suffix
+  (-5, -50 or -100) (#25).
+- `KMLib_Proto:1206_HandSolder_Dual_TH_AnnularPad`: the description read "Resistor SMD
+  0805, hand soldering" and the tags "resistor 0805". The pads and the 3D model are for
+  a 1206; the description now names the 1206 land and the through-hole annular pads
+  (#39).
 - `1751066` (Phoenix Contact SPT 2,5/ 1-H-5,0) in `KMLib_Connectors`: the two solder pins
   of the one potential were pads 1 and 2, so a board had to join them itself or leave one
   with no net. Both are pad 1 now, as on `1990973` (pads 1, 1, 2, 2), and the symbol has

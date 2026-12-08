@@ -333,7 +333,7 @@
 	(embedded_fonts no)
 	(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/1439890.stp"
 		(offset
-			(xyz -2.210000005 -7.26000012 8.959999904)
+			(xyz -1.77 -7.57 8.5)
 		)
 		(scale
 			(xyz 1 1 1)

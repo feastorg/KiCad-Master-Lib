@@ -1,0 +1,162 @@
+(footprint "MQ-xx_Winsen_6pin"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Winsen/Hanwei MQ-xx gas sensor, 6 pins on a 9.5 mm circle, 1.0 mm drill, 19 mm base; pads, courtyard and fab from KiCad Sensor:MQ-6; https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf")
+	(tags "gas sensor MQ Winsen Hanwei")
+	(property "Reference" "REF**"
+		(at 3.36 -7.64 0)
+		(layer "F.SilkS")
+		(uuid "0cc967ee-1548-4c07-ace3-2702f58feb82")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MQ-xx_Winsen_6pin"
+		(at 3.36 14.36 0)
+		(layer "F.Fab")
+		(uuid "28c5cb77-d9a6-4d79-a698-a7e0f66ece62")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.winsen-sensor.com/d/files/semiconductor/mq-6.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "638d2fbb-a753-444d-a6a0-c15fc1881d73")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Winsen/Hanwei MQ-xx gas sensor, 6-pin"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31d9d750-5c89-4fea-b6d7-fc01f56fba47")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 3.36 3.36)
+		(end 12.985 3.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "90c5f18f-0805-42ff-b6ab-89b8a303fbee")
+	)
+	(fp_circle
+		(center 3.36 3.36)
+		(end 13.11 3.36)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0dfea7d1-4b87-48c2-af47-0655a0afaac8")
+	)
+	(fp_circle
+		(center 3.36 3.36)
+		(end 12.86 3.36)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "abf47d83-20c1-4b3d-8e20-05c2cf903aeb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.65 3.68 0)
+		(layer "F.Fab")
+		(uuid "78c7ef64-1600-429c-b350-01933b7b7813")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "176c4140-3d40-46df-9cf1-0cc01c42faa2")
+	)
+	(pad "2" thru_hole circle
+		(at -1.39 3.36)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "87772cbf-e904-4c7a-b34f-a3145d75f4a2")
+	)
+	(pad "3" thru_hole circle
+		(at 0 6.72 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac72bc1a-8f82-468c-bac1-6e0d7d861371")
+	)
+	(pad "4" thru_hole circle
+		(at 6.72 6.72 180)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3302683e-42eb-4592-a7b7-889ceab1066b")
+	)
+	(pad "5" thru_hole circle
+		(at 8.11 3.36)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3c586897-cab8-4668-9508-36f61a740ad7")
+	)
+	(pad "6" thru_hole circle
+		(at 6.72 0 270)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d78a7ded-2325-474c-a1e7-3a4d575f318b")
+	)
+	(embedded_fonts no)
+	(model "${KMLIB_LOCAL}/3dmodels/Sensors.3dshapes/MQ-xx_Winsen_6pin.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

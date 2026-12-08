@@ -129,4 +129,15 @@
 		(uuid "f931da0e-d298-4412-8fc1-4a486749870a")
 	)
 	(embedded_fonts no)
+	(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/1990973.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

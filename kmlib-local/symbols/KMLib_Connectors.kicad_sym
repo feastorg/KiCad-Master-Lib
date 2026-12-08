@@ -1799,7 +1799,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/SFDatasheet-2/sf-00059279.pdf"
+		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1990106"
 			(at 19.05 -194.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3983,7 +3983,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.omega.com/spec/PCC-OST-SMP_spec.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3994,7 +3994,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Circuit board thermocouple connector, type K, vertical mount. Orderable part numbers carry a pack-size suffix: PCC-SMP-V-K-5, -50 or -100."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4005,7 +4005,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "Omega"
 			(at 0 2.286 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4125,7 +4125,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "Omega"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
