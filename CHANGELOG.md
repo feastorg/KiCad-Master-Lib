@@ -13,6 +13,13 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- A 3D model for `1990973` (Phoenix Contact SPT 2,5/ 2-H-5,0) in `KMLib_Connectors`,
+  `Connectors.3dshapes/1990973.stp`, the path boards that place it already name (#38).
+  It is a plain box built from the Phoenix data sheet: the body 11.4 x 14.4 mm and 13.5 mm
+  installed height, on the footprint's body outline (x -2.3 to 9.1, y -10.73 to 3.67 about
+  pad 1), and four 0.8 mm square solder pins 2.5 mm long on the pad centres (5.0 mm pitch,
+  8.2 mm pin spacing). Its bounding box is 11.4 x 14.4 x 16.0 mm, Phoenix's H of 16 mm
+  including the pins. Phoenix's own model, through SamacSys, may not be redistributed.
 - `KMLib_Proto:Grid_TH_SquarePad_4x3_2.54mm`, a 4-row by 3-column prototyping grid: the
   `4x4` grid without its +x column, same 1.7 mm square pads, 1.0 mm drills and 2.54 mm
   pitch, pads 1 to 9 where the `4x4` has them and 10 to 12 along the origin row. For a
@@ -237,7 +244,7 @@ grouped by dated development era rather than by version.
 
 ### Changed
 
-- Vendored upstream libraries synced ([#4]):
+- Vendored upstream libraries synced (#4):
   - `SparkFun-KiCad-Libraries` `42e5152f` → `2423e36a` (123 commits)
   - `OPL_Kicad_Library` `d3392376` → `b0035c51` (6 commits)
 
@@ -246,7 +253,7 @@ grouped by dated development era rather than by version.
 
 ---
 
-## 2026-07-11 — vendoring and library tables ([#1])
+## 2026-07-11 — vendoring and library tables (#1)
 
 ### Added
 
