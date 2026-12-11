@@ -13,6 +13,14 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `CP_Radial_D8.0mm_P3.50mm_Horizontal` in `KMLib_Passives_THT`: an 8 mm radial electrolytic laid
+  flat on the board, for boards with no room for an upright can. Pads are those of KiCad's
+  `Capacitor_THT:CP_Radial_D8.0mm_P3.50mm`. The can lies on +y beside its leads, which bend 1.5 mm
+  from the can: body 8.0 x 11.5 mm (Fab and silk), courtyard 8.5 x 14.55 mm from 1.05 mm behind the
+  lead row, 8.0 mm high off the board. KiCad's library has no laid-flat radial model, so the
+  footprint uses the stock `CP_Radial_D8.0mm_P3.50mm.step`, turned -90 deg about x, lifted 4 mm and
+  stretched 1.4375x along its axis to the 11.5 mm can (the stretch also lengthens its leads). First
+  use: Loaf_x004 C1/C2 (Rubycon 25ZLH330MEFC8X11.5).
 - `Atlas_EZO_Carrier_Gen2_Mount_3-16in` in `KMLib_Boards_Modules`: the Atlas EZO carrier mount
   for 3/16 in (4.78 mm) #4-40 female-female hex standoffs (RAF 2052-440-AL or equal) in place of
   the kit's 11 mm, which put the carrier and its EZO 22.7 mm above the board, over the 21.57 mm
