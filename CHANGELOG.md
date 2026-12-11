@@ -13,6 +13,18 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `Atlas_EZO_Carrier_Gen2_Mount_3-16in` in `KMLib_Boards_Modules`: the Atlas EZO carrier mount
+  for 3/16 in (4.78 mm) #4-40 female-female hex standoffs (RAF 2052-440-AL or equal) in place of
+  the kit's 11 mm, which put the carrier and its EZO 22.7 mm above the board, over the 21.57 mm
+  slice case roof. Pads, courtyards and graphics are those of `Atlas_EZO_Carrier_Gen2_Mount`,
+  which is unchanged. Its model, `Boards_Modules.3dshapes/EZO_Carrier_Board_Electrically_Isolated_NoStandoffs.STEP`,
+  is Atlas's `Electrically Isolated EZO Carrier Board.STEP` (2021, assembly `Iso-carry_Type-II`)
+  with its four standoff solids removed, in the same coordinates, so it sits at offset z -21.932
+  (carrier PCB bottom at model Y 26.712, seated 4.78 mm up). It is the older carrier revision:
+  it still has the RO-0505 DC-DC (10.0 mm above the carrier) and 8.70 mm EZO sockets, where the
+  Gen 2 datasheet (V 1.6) shows an ADM3260 and no DC-DC module, and 7 mm sockets; both err
+  tall. The EZO circuit is not modelled: a board declares the stack in `slice.yaml`
+  `hardware.heights` (about 18.4 mm by the datasheets, 20.4 mm worst case).
 - `M8S-04PFFR-SF8001` (Amphenol LTW M8, A-coded 4-pin female receptacle, metal shield and
   ground strap, right-angle PCB, panel nut; IP68 unmated) in `KMLib_Connectors`, with its
   footprint and a 3D model. binder 86 6618 1121 00004 (series 718, DIN EN 61076-2-104) has
