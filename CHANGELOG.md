@@ -13,6 +13,18 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `KMLib_Mechanical`, a footprint library for markers with no copper, and in it
+  `Cable_Exit_W5.1mm` and `Cable_Exit_W5.4mm`: cable-exit markers for the slice case
+  (bread-mechanical#27). Each marks where a cable from a plug that stays inside the case leaves
+  through the front panel. No pads, no 3D model, `board_only`, `exclude_from_pos_files` and
+  `exclude_from_bom`. The origin goes on the board's front edge at the middle of the cable's
+  crossing, the cable leaving toward +x. The F.CrtYd runs from the edge to 2.3 mm past it,
+  through the panel face, and is as wide as the cable's span along the edge there. A board
+  excepts `zones.front_edge:<ref>` for it and declares the cable's top in `slice.yaml`
+  `hardware.heights`; the case library then notches the panel 0.5 mm wider on each side and
+  0.5 mm above that height. The widths are the two the ACAR probe coax needs (2.8 mm RG-174):
+  5.4 mm crossing straight at 40 degrees on Slice_ACAR_L2L, 5.1 mm on Slice_ACAR_S2L, where the
+  coax bends toward the panel on a 15 mm radius.
 - `CP_Radial_D8.0mm_P3.50mm_Horizontal` in `KMLib_Passives_THT`: an 8 mm radial electrolytic laid
   flat on the board, for boards with no room for an upright can. Pads are those of KiCad's
   `Capacitor_THT:CP_Radial_D8.0mm_P3.50mm`. The can lies on +y beside its leads, which bend 1.5 mm

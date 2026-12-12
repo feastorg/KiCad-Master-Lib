@@ -5,6 +5,7 @@
 	(lib (name "KMLib_Connectors")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Connectors.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_IC_SMD")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_IC_SMD.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_IC_THT")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_IC_THT.pretty")(options "")(descr "first-party"))
+	(lib (name "KMLib_Mechanical")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Mechanical.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_Mounting")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Mounting.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_Passives_SMD")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Passives_SMD.pretty")(options "")(descr "first-party"))
 	(lib (name "KMLib_Passives_THT")(type "KiCad")(uri "${KICAD_MASTER_LIB}/kmlib-local/footprints/KMLib_Passives_THT.pretty")(options "")(descr "first-party"))
