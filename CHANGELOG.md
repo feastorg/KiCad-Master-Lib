@@ -15,15 +15,18 @@ grouped by dated development era rather than by version.
 
 - `HRO_TYPE-C-31-M-12` in `KMLib_Connectors`: the HRO TYPE-C-31-M-12 16-pin USB 2.0 Type-C
   receptacle (LCSC C165948). It is KiCad's `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12`
-  with the two rear shell slots drilled 0.6 x 1.4 mm on 1.0 x 1.8 mm pads, as the recommended
-  PCB layout in HRO's TYPE-C-31-M-12 drawing (rev A, 2020-12-08) gives them; KiCad drills
-  0.6 x 1.2 mm on 1.0 x 1.6 mm pads. The pads keep KiCad's 0.2 mm end margin, and the side
-  silk lines end 0.15 mm further out to stay 0.14 mm clear of them. Contacts, front slots
-  and courtyard are unchanged. It has no 3D model: KiCad's footprint names
-  `Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step`, which KiCad 10's 3D
-  library does not hold. Pad numbers match KiCad's
-  `Connector:USB_C_Receptacle_USB2.0_16P` (A1, A4-A9, A12, B1, B4-B9, B12, SH). It is the
-  footprint nano-4809 J1 carries in its own board library, renamed.
+  with one change taken from HRO's TYPE-C-31-M-12 drawing (rev A, 2020-12-08): the two rear
+  shell slots are drilled 0.6 x 1.4 mm, as its recommended PCB layout gives them, where KiCad
+  drills 0.6 x 1.2 mm. The drill is the drawing's; the pad, 1.0 x 1.8 mm (KiCad's is
+  1.0 x 1.6 mm), keeps KiCad's 0.2 mm margin around it, where the drawing gives 0.9 x 1.7 mm.
+  The side silk lines end 0.15 mm further out, 0.236 mm clear of the rear slot pads and
+  0.219 mm of the front ones. The contact lands, NPTH pegs, slot positions and courtyard are
+  KiCad's and differ from the drawing; #47 tracks moving them. It has no 3D model: KiCad's
+  footprint names `Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step`, which
+  KiCad 10's 3D library does not hold. Pad numbers match KiCad's
+  `Connector:USB_C_Receptacle_USB2.0_16P` (A1, A4-A9, A12, B1, B4-B9, B12, SH). Its geometry
+  and silk are identical to the copy nano-4809 J1 carries in its own board library; the name,
+  fields and model block differ.
 - `KMLib_Mechanical`, a footprint library for markers with no copper, and in it
   `Cable_Exit_W5.1mm` and `Cable_Exit_W5.4mm`: cable-exit markers for the slice case
   (bread-mechanical#27). Each marks where a cable from a plug that stays inside the case leaves

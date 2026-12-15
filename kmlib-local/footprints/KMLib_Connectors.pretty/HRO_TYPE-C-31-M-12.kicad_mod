@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "HRO TYPE-C-31-M-12 USB Type-C receptacle for USB 2.0 and PD, 16 SMD contacts and 4 plated shell slots. KiCad's Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12 with the rear shell slots drilled 0.6 x 1.4 mm (pads 1.0 x 1.8 mm), as the recommended PCB layout in HRO TYPE-C-31-M-12 drawing, rev A, 2020-12-08 gives them, where KiCad's drills 0.6 x 1.2 mm (pads 1.0 x 1.6 mm); the side silk lines end 0.15 mm further from the longer rear pads. Contacts, front slots and courtyard are otherwise KiCad's. No 3D model: KiCad's footprint names Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step, which KiCad's 3D library does not hold; https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948")
+	(descr "HRO TYPE-C-31-M-12 USB Type-C receptacle for USB 2.0 and PD, 16 SMD contacts and 4 plated shell slots. KiCad's Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12 with one change from HRO's drawing: the rear shell slots are drilled 0.6 x 1.4 mm, as the recommended PCB layout in HRO TYPE-C-31-M-12 drawing, rev A, 2020-12-08 gives them (KiCad drills 0.6 x 1.2 mm). Their pads, 1.0 x 1.8 mm, keep KiCad's 0.2 mm margin around the drill rather than the drawing's 0.9 x 1.7 mm, and the side silk lines end 0.15 mm further out. The contact lands, NPTH pegs and slot positions are KiCad's and differ from the drawing (lands 1.45 against 1.14 mm long, outer pads 0.05 mm further out, pegs 0.65 against 0.60 mm). No 3D model: KiCad's footprint names Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step, which KiCad's 3D library does not hold; https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948")
 	(tags "usb usb-c 2.0 pd")
 	(property "Reference" "REF**"
 		(at 0 -5.645 0)
@@ -40,7 +40,7 @@
 			)
 		)
 	)
-	(property "Description" "HRO TYPE-C-31-M-12 USB 2.0 Type-C receptacle, 16-pin SMD, rear shell slots drilled 0.6 x 1.4 mm per HRO's drawing"
+	(property "Description" "HRO TYPE-C-31-M-12 USB 2.0 Type-C receptacle, 16-pin SMD; KiCad's footprint with the rear shell slots drilled 0.6 x 1.4 mm as HRO's drawing gives"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
