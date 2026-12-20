@@ -1,9 +1,9 @@
-(footprint "Bus_TH_2x2_2.54mm"
+(footprint "Bus_TH_1x4_2Groups_2.54mm"
 	(version 20260206)
 	(generator "pkidl")
 	(generator_version "0.1")
 	(layer "F.Cu")
-	(descr "Prototyping bus: two pairs of through-hole pads, 2.54 mm pitch; each pair one pad number (from the AltbierProto board)")
+	(descr "Prototyping bus: one row of four through-hole pads, 2.54 mm pitch, in two pairs; each pair one pad number (from the AltbierProto board)")
 	(tags "prototyping bus")
 	(property "Reference" "REF**"
 		(at 0 0)
@@ -17,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Bus_TH_2x2_2.54mm"
+	(property "Value" "Bus_TH_1x4_2Groups_2.54mm"
 		(at 0 0)
 		(layer "F.Fab")
 		(uuid "1250c7dd-279a-57ce-bd86-d4f6614704ea")

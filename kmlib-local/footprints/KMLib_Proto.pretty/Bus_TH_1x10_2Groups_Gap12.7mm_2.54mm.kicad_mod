@@ -1,9 +1,9 @@
-(footprint "Bus_TH_2x5_Gap12.7mm_2.54mm"
+(footprint "Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 	(version 20260206)
 	(generator "pkidl")
 	(generator_version "0.1")
 	(layer "F.Cu")
-	(descr "Prototyping bus: two rows of five through-hole pads, 2.54 mm pitch, 12.7 mm apart; each row one pad number (from the AltbierProto board)")
+	(descr "Prototyping bus: one row of ten through-hole pads, 2.54 mm pitch, in two groups of five 12.7 mm apart; each group one pad number (from the AltbierProto board)")
 	(tags "prototyping bus")
 	(property "Reference" "REF**"
 		(at 0 0)
@@ -17,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Bus_TH_2x5_Gap12.7mm_2.54mm"
+	(property "Value" "Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm"
 		(at 0 0)
 		(layer "F.Fab")
 		(hide yes)
