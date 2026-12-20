@@ -1,0 +1,83 @@
+(footprint "Matrix_TH_0.8mm_ThinBack"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Matrix protoboard hole, one-sided set: 0.8 mm plated hole, 1.4 mm ring on the front, 1.1 mm ring on the back in a 2.2 mm back mask opening")
+	(tags "prototyping matrix")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b0b4ae01-cf51-5ed5-a1b3-412d4fdeeb0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Matrix_TH_0.8mm_ThinBack"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c22f8a4d-560e-5118-9832-d44d35dbc90a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1246864e-9c5c-5495-8887-0531e8547682")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83518275-1061-5bd0-9d6c-4a8c778bdbe4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "" smd circle
+		(at 0 0)
+		(size 2.2 2.2)
+		(layers "B.Mask")
+		(uuid "6e0b8e08-b9dd-5c2b-b32d-50cadb1436a5")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.1 1.1)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 1.1 1.1)
+			)
+		)
+		(uuid "65ba20bf-6275-5cfd-aaf8-7e3215312a63")
+	)
+	(embedded_fonts no)
+)

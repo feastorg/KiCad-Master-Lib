@@ -1,0 +1,66 @@
+(footprint "Pad_TH_2.0mm_Square_Drill0.9mm"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Prototyping pad: 2.0 mm square through-hole pad, 0.9 mm drill")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8fc256ff-1b51-55f9-88ea-31302f0bc463")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Value" "Pad_TH_2.0mm_Square_Drill0.9mm"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90837a6f-0855-5090-a6c8-af17b812e720")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b0e7edf0-d3fb-5b0e-ab3e-e232e4f89045")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1f60dfd-f422-56de-8bad-92d92a717a1e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.99898 1.99898)
+		(drill 0.89916)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "4c59b88e-f1a0-5925-bd0e-9167db9ca5bc")
+	)
+	(embedded_fonts no)
+)

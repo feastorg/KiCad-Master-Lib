@@ -1,0 +1,66 @@
+(footprint "Hole_TH_2.0mm_Pad3.0mm"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Plated 2.0 mm hole in a 3.0 mm pad")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5b23eb87-ff2f-52be-95d2-7062adb14d5f")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Value" "Hole_TH_2.0mm_Pad3.0mm"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a620fba0-0ee3-550d-aff8-75951a315f8e")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3300ca37-16c6-5af8-a23a-9989af411793")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ad0ba96-6b5f-5eb4-9449-4818d8e371ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3 3)
+		(drill 2)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "caa6ef88-7fe1-560e-987b-b8493246a8df")
+	)
+	(embedded_fonts no)
+)

@@ -13,6 +13,32 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- Nineteen prototyping footprints in `KMLib_Proto` and one logo in `KMLib_Aesthetic`, taken
+  from the protokit boards that used them, so that those boards can link every proto footprint
+  to this library (feastorg/protokit#4, #21). Each is the version most of the board's copies
+  carried, put back in library form; the copies differed only in pad order, reference text
+  thickness and boldness, and, on one AltbierProto bus, two extra silk labels.
+  - Matrix protoboard (electroniceel/protoboard): `Matrix_TH_0.8mm`,
+    `Matrix_TH_0.8mm_ThinBack`, `Matrix_PadBetween_Spiked`, `Matrix_PadBetween_Spiked_OneSide`,
+    `Matrix_CenterPad_Spiked`, `Matrix_CenterPad_Spiked_OneSide`. `Matrix_TH_0.8mm_ThinBack`
+    is one pad with a front/inner/back padstack: a 1.4 mm ring on F.Cu and 1.1 mm on B.Cu
+    around a 0.8 mm plated hole, in a 2.2 mm back mask opening. The source drew it as two
+    stacked pads, one per side, which KiCad 10 turns into copper on both sides.
+  - AltbierProto: `Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm`, `Bus_TH_1x4_2Groups_2.54mm` (a row
+    of pads in groups that each share a pad number, so a group is one node), and
+    `Header_TH_2x30_2.54mm`.
+  - OLIMEX SMT-PROTOBOARD: `0805_Compact_TH_SquarePad`, `Bus_TH_1x2_2.54mm`, and
+    `OSHW_Logo_Olimex` in `KMLib_Aesthetic`.
+  - kicad-proto-pcb (project-board-grid-smt): `Hole_TH_2.0mm_Pad3.0mm`,
+    `Pad_SMD_1.0mm_Square`, `Pad_TH_2.0mm_Square_Drill0.9mm`, `SOIC_1.27mm_6Pad_SMD`,
+    `SOT-23_6Pad_SMD`, `TQFP_0.8mm_64_SMD_Fanout`.
+  - sporniket/protoboard: `Row_TH_1x34_2.54mm`, `Row_TH_1x6_2.54mm`.
+
+  Value matches each footprint's name, each has a description and tags of its own, every
+  reference is hidden (a matrix pad would print one), and `attr` follows the pads
+  (through-hole when any pad is plated through, SMD otherwise; the logo is board-only, as most
+  of the library's logos are). Model paths point at KiCad 10's 3D library. The matrix
+  footprints and the buses have no model: some of their sources put a pin header there.
 - `HRO_TYPE-C-31-M-12` in `KMLib_Connectors`: the HRO TYPE-C-31-M-12 16-pin USB 2.0 Type-C
   receptacle (LCSC C165948). It is KiCad's `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12`
   with one change taken from HRO's TYPE-C-31-M-12 drawing (rev A, 2020-12-08): the two rear

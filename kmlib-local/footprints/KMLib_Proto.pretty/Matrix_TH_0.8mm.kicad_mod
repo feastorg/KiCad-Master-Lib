@@ -1,0 +1,66 @@
+(footprint "Matrix_TH_0.8mm"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Matrix protoboard hole: 0.8 mm plated hole, 1.4 mm ring on both sides")
+	(tags "prototyping matrix")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7b50844c-d244-51ee-8480-de09e45bf577")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Matrix_TH_0.8mm"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "76f5b3ce-86a7-52f5-9b28-eb2010cc7c4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "72e8f424-4003-5386-b11a-cabe18c24091")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ffa2cff-3536-587d-973a-99939d60ed60")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a995fd58-36ce-5f0d-be5a-a9b7665a4b79")
+	)
+	(embedded_fonts no)
+)
