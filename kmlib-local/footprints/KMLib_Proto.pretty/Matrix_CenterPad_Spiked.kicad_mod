@@ -52,7 +52,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(pad "1" smd custom
 		(at -0.06 -0.085)
 		(size 0.47 0.52)

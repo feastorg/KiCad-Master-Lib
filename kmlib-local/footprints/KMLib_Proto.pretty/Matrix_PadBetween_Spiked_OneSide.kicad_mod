@@ -52,7 +52,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(pad "1" smd trapezoid
 		(at -0.26 0.44 45)
 		(size 0.2475 0.2475)

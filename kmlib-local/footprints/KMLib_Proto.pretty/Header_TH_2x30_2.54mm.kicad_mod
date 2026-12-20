@@ -1,10 +1,10 @@
-(footprint "Header_Pins_C_2x30_2.54mm"
+(footprint "Header_TH_2x30_2.54mm"
 	(version 20260206)
 	(generator "pkidl")
 	(generator_version "0.1")
 	(layer "F.Cu")
-	(descr "Prototyping header C, 2x30, 2.54 mm pitch, from the AltbierProto board")
-	(tags "Through hole pin header THT 2x30 2.54mm double row")
+	(descr "Prototyping header, 2x30, 2.54 mm pitch (from the AltbierProto board)")
+	(tags "prototyping pin header 2x30")
 	(property "Reference" "REF**"
 		(at 0 0)
 		(layer "F.SilkS")
@@ -17,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "Header_Pins_C_2x30_2.54mm"
+	(property "Value" "Header_TH_2x30_2.54mm"
 		(at 0 0)
 		(layer "F.Fab")
 		(uuid "3683f910-2f8d-5372-82bd-ba0832419bfa")
