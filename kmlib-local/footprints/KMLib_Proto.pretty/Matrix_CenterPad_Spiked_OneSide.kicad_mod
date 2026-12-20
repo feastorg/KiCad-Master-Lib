@@ -7,6 +7,7 @@
 	(property "Reference" "REF**"
 		(at 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "a710e607-87eb-5080-870a-eb44b930602c")
 		(effects
 			(font
