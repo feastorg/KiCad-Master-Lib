@@ -36,8 +36,8 @@ grouped by dated development era rather than by version.
 
   Value matches each footprint's name, each has a description and tags of its own, every
   reference is hidden (a matrix pad would print one), and `attr` follows the pads
-  (through-hole when any pad is plated through, SMD otherwise; the logo is board-only, as the
-  library's other logos are). Model paths point at KiCad 10's 3D library. The matrix
+  (through-hole when any pad is plated through, SMD otherwise; the logo is board-only, as most
+  of the library's logos are). Model paths point at KiCad 10's 3D library. The matrix
   footprints and the buses have no model: some of their sources put a pin header there.
 - `HRO_TYPE-C-31-M-12` in `KMLib_Connectors`: the HRO TYPE-C-31-M-12 16-pin USB 2.0 Type-C
   receptacle (LCSC C165948). It is KiCad's `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12`
