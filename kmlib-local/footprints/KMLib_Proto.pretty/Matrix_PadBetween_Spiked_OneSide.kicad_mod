@@ -1,0 +1,111 @@
+(footprint "Matrix_PadBetween_Spiked_OneSide"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Matrix protoboard pad between two holes, spiked to bridge with solder, front only")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(uuid "3f88a499-a7b1-538c-be4f-ea2cb9cb8509")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Matrix_PadBetween_Spiked_OneSide"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad7a4f73-7da0-53e4-8f4e-329d99cbeae6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f0d072d-3175-561a-8bed-0888fd9ec0ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "941d028a-e6c4-5bf2-990f-7acfbb33dbbe")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" smd trapezoid
+		(at -0.26 0.44 45)
+		(size 0.2475 0.2475)
+		(rect_delta 0 0.2474)
+		(layers "F.Cu" "F.Mask")
+		(uuid "896229aa-d1f7-52ea-b3c6-d2138a34fbff")
+	)
+	(pad "1" smd trapezoid
+		(at -0.25 -0.4 -45)
+		(size 0.2828 0.2828)
+		(rect_delta 0 0.2827)
+		(layers "F.Cu" "F.Mask")
+		(uuid "00467c9c-bd1e-51d6-a330-6e5feac497a5")
+	)
+	(pad "1" smd trapezoid
+		(at -0.25 0.4 -135)
+		(size 0.2828 0.2828)
+		(rect_delta 0 0.2827)
+		(layers "F.Cu" "F.Mask")
+		(uuid "3175327a-de85-5ad8-a930-6b8e8bd62fe7")
+	)
+	(pad "1" smd trapezoid
+		(at 0 -0.65)
+		(size 0.35 0.35)
+		(rect_delta 0 0.3499)
+		(layers "F.Cu" "F.Mask")
+		(uuid "30ed7488-5186-58ac-b7df-4bc285dc09d0")
+	)
+	(pad "1" smd rect
+		(at 0 -0.06)
+		(size 0.7 0.85)
+		(layers "F.Cu" "F.Mask")
+		(uuid "6f06f69c-d26e-5e93-832a-5247eb95a064")
+	)
+	(pad "1" smd trapezoid
+		(at 0.25 -0.4 45)
+		(size 0.2828 0.2828)
+		(rect_delta 0 0.2827)
+		(layers "F.Cu" "F.Mask")
+		(uuid "4a0359aa-7440-5827-85e9-48d8a4749934")
+	)
+	(pad "1" smd trapezoid
+		(at 0.25 0.4 135)
+		(size 0.2828 0.2828)
+		(rect_delta 0 0.2827)
+		(layers "F.Cu" "F.Mask")
+		(uuid "00a401b4-5a7a-5fc4-921d-1f2b2ce1c366")
+	)
+	(pad "1" smd trapezoid
+		(at 0.25 0.44 -45)
+		(size 0.2475 0.2475)
+		(rect_delta 0 0.2474)
+		(layers "F.Cu" "F.Mask")
+		(uuid "0c26ae5a-1373-5e27-9755-06af91042acc")
+	)
+	(embedded_fonts no)
+)

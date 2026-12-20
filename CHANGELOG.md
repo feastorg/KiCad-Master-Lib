@@ -13,6 +13,28 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- Nineteen prototyping footprints in `KMLib_Proto` and one logo in `KMLib_Aesthetic`, taken
+  from the protokit boards that used them, so that those boards can link every proto footprint
+  to this library (feastorg/protokit#4, #21). Each is the version most of the board's copies
+  carried, put back in library form; the copies differed only in pad order, reference text
+  thickness and, on one AltbierProto header, two extra silk labels.
+  - Matrix protoboard (electroniceel/protoboard): `Matrix_TH_0.8mm`,
+    `Matrix_TH_0.8mm_ThinBack`, `Matrix_PadBetween_Spiked`, `Matrix_PadBetween_Spiked_OneSide`,
+    `Matrix_CenterPad_Spiked`, `Matrix_CenterPad_Spiked_OneSide`. `Matrix_TH_0.8mm_ThinBack`
+    is one pad with a front/inner/back padstack: a 1.4 mm ring on F.Cu and 1.1 mm on B.Cu
+    around a 0.8 mm plated hole, in a 2.2 mm back mask opening. The source drew it as two
+    stacked pads, one per side, which KiCad 10 turns into copper on both sides.
+  - AltbierProto: `Header_Pins_A_2.54mm`, `Header_Pins_B_2.54mm`, `Header_Pins_C_2x30_2.54mm`.
+  - OLIMEX SMT-PROTOBOARD: `0805_Compact_TH_SquarePad`, `Header_Pins_2_2.54mm`, and
+    `OSHW_Logo_Olimex` in `KMLib_Aesthetic`.
+  - kicad-proto-pcb (project-board-grid-smt): `Hole_TH_2.0mm_Pad3.0mm`,
+    `Pad_SMD_1.0mm_Square`, `Pad_TH_2.0mm_Square_Drill0.9mm`, `SOIC_6_Strips_SMD`,
+    `SOT-23_6Pad_SMD`, `TQFP_0.8mm_SMD`.
+  - sporniket/protoboard: `Row_TH_1x34_2.54mm`, `Row_TH_1x6_2.54mm`.
+
+  Value matches each footprint's name, and each has a description of its own. Model paths
+  point at KiCad 10's 3D library; the matrix footprints have no model, where the source put a
+  pin header on every hole.
 - `HRO_TYPE-C-31-M-12` in `KMLib_Connectors`: the HRO TYPE-C-31-M-12 16-pin USB 2.0 Type-C
   receptacle (LCSC C165948). It is KiCad's `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12`
   with one change taken from HRO's TYPE-C-31-M-12 drawing (rev A, 2020-12-08): the two rear

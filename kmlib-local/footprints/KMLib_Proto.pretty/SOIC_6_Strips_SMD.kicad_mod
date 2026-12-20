@@ -1,0 +1,213 @@
+(footprint "SOIC_6_Strips_SMD"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Prototyping site: six SMD strips for a SOIC-style part")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(uuid "f05eea84-9335-5b19-b033-19c2d8fbc3db")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Value" "SOIC_6_Strips_SMD"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "963221e4-244b-5d07-9734-665b6ce3ba1b")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39400a39-6123-50f1-9258-13978e2f1eef")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81103e66-a489-51c9-9476-71be934f90a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.905 -3.81)
+		(end -1.905 -2.54)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf5658f3-8935-5922-bc72-47591ee4b3e9")
+	)
+	(fp_line
+		(start -1.905 -2.54)
+		(end 1.905 -2.54)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a8f474b-88aa-578f-832e-b4888e1ab88a")
+	)
+	(fp_line
+		(start -1.905 2.54)
+		(end -1.905 -2.54)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6ca81b1-bf58-53d0-bd87-e7de0ebe6efa")
+	)
+	(fp_line
+		(start -1.905 2.54)
+		(end -1.905 3.81)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7467ba3-5074-5651-9f8a-f71712a95963")
+	)
+	(fp_line
+		(start -1.905 3.81)
+		(end 1.905 3.81)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a0b8252-8d88-582b-be34-722e9dff32d4")
+	)
+	(fp_line
+		(start -1.27 2.54)
+		(end -1.905 1.905)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d087b24e-2582-54d5-a6e9-45b8af39b140")
+	)
+	(fp_line
+		(start -1.27 3.81)
+		(end -1.905 3.175)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "26ace145-85cb-5ba6-8115-5fbe56467b68")
+	)
+	(fp_line
+		(start 1.905 -3.81)
+		(end -1.905 -3.81)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "366f71ab-a7c3-5412-be98-4349758bfe4f")
+	)
+	(fp_line
+		(start 1.905 -2.54)
+		(end 1.905 -3.81)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8830094-56fb-56d3-80c5-2abd76c8edf3")
+	)
+	(fp_line
+		(start 1.905 -2.54)
+		(end 1.905 2.54)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f526b608-8408-50f3-a619-9900c2cec226")
+	)
+	(fp_line
+		(start 1.905 2.54)
+		(end -1.905 2.54)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "67d01c2c-2ce0-576f-80fb-f01c87ab8528")
+	)
+	(fp_line
+		(start 1.905 3.81)
+		(end 1.905 2.54)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed1fff59-b48b-5524-adb8-b110c6504194")
+	)
+	(pad "1" smd rect
+		(at -1.27 3.81)
+		(size 0.6858 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "54475c6f-e129-588f-a62c-70594991cbbb")
+	)
+	(pad "2" smd rect
+		(at 0 3.81)
+		(size 0.6858 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "828cb237-141b-5bca-987c-d68510fb2a3d")
+	)
+	(pad "3" smd rect
+		(at 1.27 3.81)
+		(size 0.6858 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fcf6a8e9-ab50-52a2-8958-f3a8bc7f4874")
+	)
+	(pad "4" smd rect
+		(at 1.27 -3.81)
+		(size 0.6858 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c11d555a-5db4-5683-af46-a221b27c6971")
+	)
+	(pad "5" smd rect
+		(at 0 -3.81)
+		(size 0.6858 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "afdc8a47-bf04-5e96-85db-4a1006a586bd")
+	)
+	(pad "6" smd rect
+		(at -1.27 -3.81)
+		(size 0.6858 3.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6a6e3b16-d9d6-508f-96ce-f004a40cf76d")
+	)
+	(embedded_fonts no)
+)

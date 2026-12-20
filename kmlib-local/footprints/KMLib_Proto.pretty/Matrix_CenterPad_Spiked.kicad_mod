@@ -1,0 +1,85 @@
+(footprint "Matrix_CenterPad_Spiked"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "Matrix protoboard pad at the centre of four holes, spiked to bridge with solder, on both sides")
+	(property "Reference" "REF**"
+		(at 0 0)
+		(layer "F.SilkS")
+		(uuid "fa995673-c929-5963-9687-269f35f36e56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Matrix_CenterPad_Spiked"
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83519e27-44b0-5836-b937-db8d7efc0ea9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9053cf7f-21a2-57b9-9aef-8aec38393f45")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c5b0e91-4991-59e7-a5b5-a7dc5068b2b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" smd custom
+		(at -0.06 -0.085)
+		(size 0.47 0.52)
+		(layers "*.Cu" "*.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.585 0.085)
+					(xy 0.06 -0.56)
+					(xy 0.357 -0.263)
+					(xy 0.583 -0.263)
+					(xy 0.235 0.085)
+					(xy 0.582 0.432)
+					(xy 0.407 0.432)
+					(xy 0.407 0.607)
+					(xy 0.06 0.26)
+					(xy -0.288 0.608)
+					(xy -0.288 0.382)
+				)
+				(width 0.001)
+				(fill yes)
+			)
+		)
+		(uuid "9d93f54e-ab9c-5679-a455-1a3aeb6d9e33")
+	)
+	(embedded_fonts no)
+)
