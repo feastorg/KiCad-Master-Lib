@@ -241,6 +241,13 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `Matrix_CenterPad_Spiked_OneSide` in `KMLib_Proto` is one custom pad: the rectangle as its
+  anchor and the six spikes as polygons. It was seven pads numbered 1, two of them at the same
+  position and size, and KiCad's library comparison flagged an identical board copy as
+  differing at a count that changed from run to run (95 to 112 on protokit's one-sided 10x24
+  matrix board). The copper and the mask opening are unchanged: a geometry diff of the
+  plotted F.Cu and F.Mask adds and removes 0.0 mm², and DRC no longer flags the copies
+  (feastorg/protokit#34).
 - `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
   offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
   sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
