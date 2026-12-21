@@ -24,6 +24,12 @@ grouped by dated development era rather than by version.
     is one pad with a front/inner/back padstack: a 1.4 mm ring on F.Cu and 1.1 mm on B.Cu
     around a 0.8 mm plated hole, in a 2.2 mm back mask opening. The source drew it as two
     stacked pads, one per side, which KiCad 10 turns into copper on both sides.
+    `Matrix_CenterPad_Spiked_OneSide` is one custom pad, the rectangle as its anchor and the
+    six spikes as polygons, as `Matrix_CenterPad_Spiked` is. The source drew it as seven pads
+    numbered 1, two at the same position and size, and KiCad's library comparison flagged
+    identical board copies at a count that changed between runs (95 to 112 on protokit's
+    one-sided 10x24 matrix board). The copper and mask opening are the same
+    (feastorg/protokit#34).
   - AltbierProto: `Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm`, `Bus_TH_1x4_2Groups_2.54mm` (a row
     of pads in groups that each share a pad number, so a group is one node), and
     `Header_TH_2x30_2.54mm`.
