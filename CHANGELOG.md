@@ -24,6 +24,12 @@ grouped by dated development era rather than by version.
     is one pad with a front/inner/back padstack: a 1.4 mm ring on F.Cu and 1.1 mm on B.Cu
     around a 0.8 mm plated hole, in a 2.2 mm back mask opening. The source drew it as two
     stacked pads, one per side, which KiCad 10 turns into copper on both sides.
+    `Matrix_CenterPad_Spiked_OneSide` is one custom pad, the rectangle as its anchor and the
+    six spikes as polygons, as `Matrix_CenterPad_Spiked` is. The source drew it as seven pads
+    numbered 1, two at the same position and size, and KiCad's library comparison flagged
+    identical board copies at a count that changed between runs (95 to 112 on protokit's
+    one-sided 10x24 matrix board). The copper and mask opening are the same
+    (feastorg/protokit#34).
   - AltbierProto: `Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm`, `Bus_TH_1x4_2Groups_2.54mm` (a row
     of pads in groups that each share a pad number, so a group is one node), and
     `Header_TH_2x30_2.54mm`.
@@ -241,13 +247,6 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
-- `Matrix_CenterPad_Spiked_OneSide` in `KMLib_Proto` is one custom pad: the rectangle as its
-  anchor and the six spikes as polygons. It was seven pads numbered 1, two of them at the same
-  position and size, and KiCad's library comparison flagged an identical board copy as
-  differing at a count that changed from run to run (95 to 112 on protokit's one-sided 10x24
-  matrix board). The copper and the mask opening are unchanged: a geometry diff of the
-  plotted F.Cu and F.Mask adds and removes 0.0 mm², and DRC no longer flags the copies
-  (feastorg/protokit#34).
 - `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
   offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
   sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
