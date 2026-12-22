@@ -45,6 +45,14 @@ grouped by dated development era rather than by version.
   (through-hole when any pad is plated through, SMD otherwise; the logo is board-only, as most
   of the library's logos are). Model paths point at KiCad 10's 3D library. The matrix
   footprints and the buses have no model: some of their sources put a pin header there.
+  The courtyards of the three AltbierProto footprints and `Bus_TH_1x2_2.54mm` run 1.27 mm
+  from the outer pad centres, the edge of each pad's 2.54 mm grid cell, so copies tiled at
+  2.54 mm touch and do not overlap (feastorg/protokit#44). The source drew them 0.05 to
+  0.54 mm further out, and DRC (KiCad 10.0.8) reported 199 courtyards_overlap errors, its
+  cap, on protokit's project-board-altbier; 47 remain, where that board places its left
+  column of `Bus_TH_1x4_2Groups_2.54mm` 0.01 to 0.03 mm off the grid of the
+  `Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm` column beside it. KiCad does not report
+  courtyards that only touch.
 - `HRO_TYPE-C-31-M-12` in `KMLib_Connectors`: the HRO TYPE-C-31-M-12 16-pin USB 2.0 Type-C
   receptacle (LCSC C165948). It is KiCad's `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12`
   with one change taken from HRO's TYPE-C-31-M-12 drawing (rev A, 2020-12-08): the two rear
@@ -336,6 +344,40 @@ grouped by dated development era rather than by version.
 - `ADUM5010ARSZ-RL7_Isolated_DC-DC`: the GNDP and GNDISO pins were `power_out`, so tying
   a side's grounds together raised `pin_to_pin` ERC errors, and VISO was `unspecified`,
   so nothing drove the isolated supply. Grounds are now `power_in` and VISO `power_out`.
+- `TQFP_0.50mm_32-100_TH_AnnularPad` in `KMLib_Proto`: the twelve corner through-hole pads
+  (101-112) were 1.7 mm on 1.0 mm drills, 1.796 mm apart along each diagonal, so
+  neighbouring pads stood 0.096 mm apart. They are 1.5 mm now, 0.296 mm apart with a
+  0.25 mm annular ring. Drills and positions are unchanged. On protokit's
+  project-board-olimex-smt (feastorg/protokit#46), DRC (KiCad 10.0.8) no longer reports the
+  8 clearance and 8 solder-mask-bridge errors between corner pads, nor 28 silk_overlap
+  warnings where those pads, which carry F.SilkS, met the board's silk lines.
+- `SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad` in `KMLib_Proto`: the socket's two
+  locating-peg holes were plated pads numbered 0, 1.0 mm pads on 1.0 mm drills, so they had
+  no annular ring. They are unplated (`np_thru_hole`) now, unnumbered and on `*.Cu` and
+  `*.Mask` only, as KiCad's NPTH pads are, at the same positions with the same 1.0 mm drill
+  and mask opening. A board's drill output moves the two holes from the plated file to the
+  unplated one, and F.Silkscreen loses the two 1.0 mm discs the pads printed over the
+  holes. On project-board-olimex-smt this clears 2 annular_width errors, 2 padstack
+  warnings and 4 silk_overlap warnings.
+- `OrthogonalBus_Node_ProtoPlus` in `KMLib_Proto`: the solder-jumper tab on each face
+  overlaps the hole's ring, but had no pad number, so KiCad treated it as copper apart from
+  the ring it is joined to. Both tabs are pad 1 now, the hole's number. On protokit's
+  protoplus (feastorg/protokit#48), DRC (KiCad 10.0.8) no longer reports a tab-to-ring
+  clearance error (actual 0.0 mm) or solder-mask bridge on each face of each node, an
+  estimated 236 of each on its 118 nodes (2 per node, as measured on a 23-node copy; the
+  full board stops reporting at 499 and 199), nor any of the hole_clearance errors (about
+  145, varying between runs) that KiCad reports for the same pairs when clearance is
+  capped. Copper and mask are unchanged.
+- `OrthogonalBus_Node_ProtoPlus` in `KMLib_Proto`: the solder-jumper gap between each tab
+  and its bus strip was 0.1 mm, and so was the mask web between their openings. JLCPCB's
+  minimum mask web on black or white mask is 0.13 mm (jlcpcb.com/capabilities/
+  pcb-capabilities, read 2026-12-21), so on those colours the web would be dropped. The
+  bus strips moved 0.05 mm away from the hole, both copies of each: pad 2 (F.Cu) from x 1.2
+  to 1.25, pad 3 (B.Cu) from y -1.2 to -1.25. The tab-to-strip gap and its mask web are
+  0.15 mm, ring to strip 0.188 mm (was 0.138), and strip to the next node's ring 0.228 mm
+  (was 0.278); on protokit's protoplus, 5 node pairs on its top row, placed at 2.535 mm
+  pitch, read 0.223 mm. Tabs, hole and pad sizes are unchanged, and the strips still abut
+  their neighbours' strips (feastorg/protokit#48).
 
 ### Removed
 
