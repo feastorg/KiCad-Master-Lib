@@ -364,6 +364,15 @@ grouped by dated development era rather than by version.
   error (actual 0.0 mm) or solder-mask bridge on each face of each node, 236 of each on its
   118 nodes, nor the hole_clearance errors (140 to 145, varying between runs) that came
   from the same pairs. Copper and mask are unchanged.
+- `KMLib_Proto:OrthogonalBus_Node_ProtoPlus`: the solder-jumper gap between each tab and
+  its bus strip was 0.1 mm, and so was the mask web between their openings. JLCPCB's
+  minimum mask web on black or white mask is 0.13 mm (jlcpcb.com/capabilities/
+  pcb-capabilities, read 2026-12-21), so on those colours the web would be dropped. The
+  bus strips moved 0.05 mm away from the hole, both copies of each: pad 2 (F.Cu) from x 1.2
+  to 1.25, pad 3 (B.Cu) from y -1.2 to -1.25. The tab-to-strip gap and its mask web are
+  0.15 mm, ring to strip 0.188 mm (was 0.138), and strip to the next node's ring 0.228 mm
+  (was 0.278). Tabs, hole and pad sizes are unchanged, and the strips still abut their
+  neighbours' strips (feastorg/protokit#48).
 
 ### Removed
 
