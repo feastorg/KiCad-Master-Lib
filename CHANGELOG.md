@@ -24,7 +24,7 @@ grouped by dated development era rather than by version.
   `Package_SO:TSOP-II-44_10.16x18.41mm_P0.8mm`. It fits the datasheet's package 51-85087
   (Figure 17: body 10.058-10.262 x 18.313-18.517 mm, lead tips 11.735-11.938 mm apart, feet
   0.406-0.597 mm, leads 0.30-0.40 mm at 0.8 mm): its 0.55 mm lands run 4.825 to 6.35 mm off
-  centre, from inside the shortest foot's heel to past the longest lead's tip.
+  centre, from inside the innermost heel (5.27 mm) to past the outermost lead tip (5.97 mm).
   Pin-compatible 64K x 16 SRAMs such as the CY7C1021BV33/CV33 differ only in names (A15-A12
   on 18-21, NC on 22, 23 and 28, BHE/BLE for UB/LB).
 - Nineteen prototyping footprints in `KMLib_Proto` and one logo in `KMLib_Aesthetic`, taken
