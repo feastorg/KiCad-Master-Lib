@@ -67,6 +67,17 @@ grouped by dated development era rather than by version.
   `Connector:USB_C_Receptacle_USB2.0_16P` (A1, A4-A9, A12, B1, B4-B9, B12, SH). Its geometry
   and silk are identical to the copy nano-4809 J1 carries in its own board library; the name,
   fields and model block differ.
+- `Cable_Exit_W7.0mm` and `Cable_Exit_W9.0mm` in `KMLib_Mechanical`, cable-exit markers like the
+  W5.1/W5.4 pair: 7.0 mm for a shielded Cat5e patch cable (about 6 mm) leaving an RJ45 plug that
+  stays inside the case, 9.0 mm for a round-jacketed 16-way cable (about 8 mm) leaving a 2x8 IDC
+  plug. For Slice_STPC r2's encoder ports and AUX header.
+- Box 3D models in `Connectors.3dshapes` for two connectors with no vendor or KiCad model, each
+  in its KiCad footprint's frame: `RJ45_Connfly_DS1128-09.step` (16.4 x 15.75 x 13.1 mm, Connfly
+  drawing C-DS1128-09-XXXX-X-B, for `Connector_RJ:RJ45_Connfly_DS1128-09-S8xx-S_Horizontal`) and
+  `TerminalBlock_282834-4_DB125.step` (10.64 x 6.30 x 8.40 mm, DORABO DB125-2.54-4P drawing T0-1,
+  for `TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal`). A board
+  points its footprint at `${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/...` for the case height
+  check.
 - `KMLib_Mechanical`, a footprint library for markers with no copper, and in it
   `Cable_Exit_W5.1mm` and `Cable_Exit_W5.4mm`: cable-exit markers for the slice case
   (bread-mechanical#27). Each marks where a cable from a plug that stays inside the case leaves
