@@ -13,6 +13,14 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`
+  in `KMLib_Connectors`: straight 2.54 mm pin headers with every pad round, 1.4 mm on a
+  1.0 mm hole, for breadboard widgets whose pins sit at a routed edge (feastorg/protokit#55).
+  KiCad's stock headers have a square 1.7 mm pad 1, whose corner comes within 0.06 mm of a
+  strip end rounded about the pin, and 1.7 mm round pads come within 0.10 mm of an edge
+  0.95 mm from the pin; a 1.4 mm pad keeps 0.25 mm in both. The fabrication outline,
+  courtyard, text and 3D model are KiCad's `PinHeader_1x0N_P2.54mm_Vertical`'s; there is no
+  silkscreen outline or pin-1 mark, which at such an edge would fall off the board.
 - `FM22L16-55-TG_FRAM` (Infineon, formerly Cypress, FM22L16 4-Mbit 256K x 16 F-RAM,
   2.7 to 3.6 V, 55 ns, TSOP-II-44) in `KMLib_IC_Digital`, for protokit's
   ic-tsopii44-adapter (feastorg/protokit#52). Pins follow datasheet 001-86188 Rev. *H,
