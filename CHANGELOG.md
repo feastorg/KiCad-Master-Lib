@@ -45,6 +45,14 @@ grouped by dated development era rather than by version.
   (through-hole when any pad is plated through, SMD otherwise; the logo is board-only, as most
   of the library's logos are). Model paths point at KiCad 10's 3D library. The matrix
   footprints and the buses have no model: some of their sources put a pin header there.
+  The courtyards of the three AltbierProto footprints and `Bus_TH_1x2_2.54mm` run 1.27 mm
+  from the outer pad centres, the edge of each pad's 2.54 mm grid cell, so copies tiled at
+  2.54 mm touch and do not overlap (feastorg/protokit#44). The source drew them 0.05 to
+  0.54 mm further out, and DRC (KiCad 10.0.8) reported 199 courtyards_overlap errors, its
+  cap, on protokit's project-board-altbier; 47 remain, where that board places its left
+  column of `Bus_TH_1x4_2Groups_2.54mm` 0.01 to 0.03 mm off the grid of the
+  `Bus_TH_1x10_2Groups_Gap12.7mm_2.54mm` column beside it. KiCad does not report
+  courtyards that only touch.
 - `HRO_TYPE-C-31-M-12` in `KMLib_Connectors`: the HRO TYPE-C-31-M-12 16-pin USB 2.0 Type-C
   receptacle (LCSC C165948). It is KiCad's `Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12`
   with one change taken from HRO's TYPE-C-31-M-12 drawing (rev A, 2020-12-08): the two rear
