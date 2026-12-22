@@ -116,7 +116,7 @@
 		(layer "F.SilkS")
 		(uuid "1e8fc35d-169d-43f4-bc29-6050df9e9b99")
 	)
-	(pad "0" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 3.25 -3.05)
 		(size 1 1)
 		(drill 1)
@@ -124,7 +124,7 @@
 		(remove_unused_layers no)
 		(uuid "83c364d8-b9f1-4769-9577-a55482df5067")
 	)
-	(pad "0" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 3.25 4.95)
 		(size 1 1)
 		(drill 1)

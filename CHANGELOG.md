@@ -343,6 +343,12 @@ grouped by dated development era rather than by version.
   project-board-olimex-smt (feastorg/protokit#46), DRC (KiCad 10.0.8) no longer reports the
   8 clearance and 8 solder-mask-bridge errors between corner pads, nor 24 silk_overlap
   warnings where those pads, which carry F.SilkS, met the board's silk lines.
+- `KMLib_Proto:SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad`: the socket's two locating-peg
+  holes were plated pads numbered 0, 1.0 mm pads on 1.0 mm drills, so they had no annular
+  ring. They are unplated (`np_thru_hole`) now and unnumbered, as KiCad's NPTH pads are, at
+  the same positions with the same 1.0 mm drill and mask opening. A board's drill output
+  moves the two holes from the plated file to the unplated one. On
+  project-board-olimex-smt this clears 2 annular_width errors and 2 padstack warnings.
 
 ### Removed
 
