@@ -13,6 +13,16 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `CUI_RCJ-041` in `KMLib_Connectors`: the Same Sky (formerly CUI Devices) RCJ-041 right-angle
+  RCA jack, moved here from protokit's conn-rca, which had kept it in its own library since
+  feastorg/protokit#41, so that conn-rca and conn-combo-rca2-audio35-5p-2sw
+  (feastorg/protokit#50) share it. It follows the RCJ-04 series datasheet (rev 1.07,
+  10/15/2026). Pin 1, the sleeve, is a 1.3 x 2.5 mm slot across the axis, 4 mm behind the
+  housing front; pin 2, the centre contact, a 1.0 x 2.5 mm slot along the axis, 4.5 mm behind
+  pin 1. The housing front sits on the board edge, and the board outline must draw the two
+  1.8 x 1.7 mm notches for the housing's front tabs, 3.35 to 5.15 mm either side of the axis.
+  The pads and graphics are conn-rca's, unchanged; only the name, description and tags are
+  new. It has no 3D model.
 - `MCP16252T-I-CH_Boost_Regulator` in `KMLib_IC_Power`: Microchip's MCP16252 synchronous
   boost regulator in SOT-23-6, for protokit's pwr-mcp16252-boost-sot23 (feastorg/protokit#54);
   neither KiCad's stock libraries nor this one has an MCP16251/2 symbol. Pins follow
