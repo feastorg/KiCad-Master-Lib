@@ -13,7 +13,7 @@ grouped by dated development era rather than by version.
 
 ### Added
 
-- `FM22L16-55-TG_FRAM` (Infineon, formerly Cypress/Ramtron, FM22L16 4-Mbit 256K x 16 F-RAM,
+- `FM22L16-55-TG_FRAM` (Infineon, formerly Cypress, FM22L16 4-Mbit 256K x 16 F-RAM,
   2.7 to 3.6 V, 55 ns, TSOP-II-44) in `KMLib_IC_Digital`, for protokit's
   ic-tsopii44-adapter (feastorg/protokit#52). Pins follow datasheet 001-86188 Rev. *H,
   Figure 1 and Pin Definitions: 1-5 A4-A0, 6 ~CE, 7-10 DQ0-DQ3, 11 VDD, 12 VSS, 13-16
@@ -25,8 +25,10 @@ grouped by dated development era rather than by version.
   (Figure 17: body 10.058-10.262 x 18.313-18.517 mm, lead tips 11.735-11.938 mm apart, feet
   0.406-0.597 mm, leads 0.30-0.40 mm at 0.8 mm): its 0.55 mm lands run 4.825 to 6.35 mm off
   centre, from inside the innermost heel (5.27 mm) to past the outermost lead tip (5.97 mm).
-  Pin-compatible 64K x 16 SRAMs such as the CY7C1021BV33/CV33 differ only in names (A15-A12
-  on 18-21, NC on 22, 23 and 28, BHE/BLE for UB/LB).
+  The CY7C1021BV33/CV33 64K x 16 SRAMs share the package, power and bus pins but differ in
+  pins 18-23 and 28 (A15-A12 on 18-21, NC on 22, 23 and 28) and in names (BHE/BLE for
+  UB/LB, I/O1-I/O16 for DQ0-DQ15); on a board laid out for those SRAMs, pin 28 (the
+  FM22L16's ZZ) must be tied high.
 - Nineteen prototyping footprints in `KMLib_Proto` and one logo in `KMLib_Aesthetic`, taken
   from the protokit boards that used them, so that those boards can link every proto footprint
   to this library (feastorg/protokit#4, #21). Each is the version most of the board's copies
