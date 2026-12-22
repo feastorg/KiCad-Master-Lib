@@ -357,6 +357,13 @@ grouped by dated development era rather than by version.
   the same positions with the same 1.0 mm drill and mask opening. A board's drill output
   moves the two holes from the plated file to the unplated one. On
   project-board-olimex-smt this clears 2 annular_width errors and 2 padstack warnings.
+- `KMLib_Proto:OrthogonalBus_Node_ProtoPlus`: the solder-jumper tab on each face overlaps
+  the hole's ring, but had no pad number, so KiCad treated it as copper apart from the ring
+  it is joined to. Both tabs are pad 1 now, the hole's number. On protokit's protoplus
+  (feastorg/protokit#48), DRC (KiCad 10.0.8) no longer reports a tab-to-ring clearance
+  error (actual 0.0 mm) or solder-mask bridge on each face of each node, 236 of each on its
+  118 nodes, nor the hole_clearance errors (140 to 145, varying between runs) that came
+  from the same pairs. Copper and mask are unchanged.
 
 ### Removed
 
