@@ -394,14 +394,21 @@ grouped by dated development era rather than by version.
   0.2396 mm from the 1.0 mm grid pad in line with it, under that board's 0.254 mm netclass.
   They are 3.5 mm long now, centred at y ±3.76 (was ±3.81): the inner (heel) end stays at
   2.01 mm, the outer (toe) end moves in to 5.51 mm, and the gap to the grid pad is
-  0.3396 mm. Copper, mask and paste openings each lose 0.1 mm at the toe. The heel stays
-  where it was because grid-smt places a `SOT-23_6Pad_SMD` site on the same centre, whose
-  pads end 1.70 mm off centre; KiCad's `SOIC-8_3.9x4.9mm_P1.27mm` land runs from 1.50 to
-  3.45 mm. The silkscreen outline was a 3.81 x 5.08 mm box (0.2 mm lines) drawn across all
-  six pads, and copies placed 3.81 mm apart overlapped it. It is now a body outline
-  between the pad rows: 3.3 x 3.71 mm at the line centres, 0.15 mm lines, 0.08 mm from the
-  pads' inner ends, open at the middle of each side so a reference text there does not
-  cross it, with a 0.3 mm chamfer at pin 1. On project-board-grid-smt (feastorg/protokit#45),
+  0.3396 mm. Copper, mask and paste openings each lose 0.1 mm at the toe. The heel is
+  unchanged. By JEDEC MS-012 (lead tip 2.90 to 3.10 mm off centre, foot 0.40 to 1.27 mm)
+  the land reaches about 2.4 mm past the lead tip and covers typical feet (about 0.6 to
+  0.8 mm) with about 0.2 mm for a heel fillet, but falls short of the heel of the longest
+  feet, which reaches in to about 1.63 mm; KiCad's `SOIC-8_3.9x4.9mm_P1.27mm` land runs
+  from 1.50 to 3.45 mm. Keeping the heel at 2.01 mm is a design choice, not a clearance
+  limit: it keeps the lands of the `SOT-23_6Pad_SMD` site that grid-smt places on the same
+  centre, which end 1.70 mm off centre, separate from the SOIC strips. The silkscreen
+  outline was a 3.81 x 5.08 mm box (0.2 mm lines) drawn across all six pads, and copies
+  placed 3.81 mm apart overlapped it. It is now a site marker between the pad rows,
+  3.45 x 3.86 mm over its 0.15 mm lines, smaller than a 3.9 mm SOIC body, so a placed part
+  covers it. It is open at the middle of each side so a reference text there does not
+  cross it, and has a 0.3 mm chamfer at pin 1. It stands 0.08 mm from the pads' inner
+  ends, which passes on grid-smt only because that board's minimum silk clearance is 0; a
+  fab may clip it. On project-board-grid-smt (feastorg/protokit#45),
   DRC (KiCad 10.0.8) no longer reports the 72 clearance errors, 168 silk_over_copper
   warnings and 199 (its cap) silk_overlap warnings these copies caused.
 
