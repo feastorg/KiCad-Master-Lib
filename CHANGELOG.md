@@ -18,8 +18,25 @@ grouped by dated development era rather than by version.
   1.0 mm hole, for breadboard widgets whose pins sit at a routed edge (feastorg/protokit#55).
   KiCad's stock headers have a square 1.7 mm pad 1, whose corner comes within 0.06 mm of a
   strip end rounded about the pin, and 1.7 mm round pads come within 0.10 mm of an edge
-  0.95 mm from the pin; a 1.4 mm pad keeps 0.25 mm in both. The body outline and 3D model
-  follow KiCad's header; the silkscreen is a pin-1 bar only.
+  0.95 mm from the pin; a 1.4 mm pad keeps 0.25 mm in both. The fabrication outline,
+  courtyard, text and 3D model are KiCad's `PinHeader_1x0N_P2.54mm_Vertical`'s; there is no
+  silkscreen outline or pin-1 mark, which at such an edge would fall off the board.
+- `FM22L16-55-TG_FRAM` (Infineon, formerly Cypress, FM22L16 4-Mbit 256K x 16 F-RAM,
+  2.7 to 3.6 V, 55 ns, TSOP-II-44) in `KMLib_IC_Digital`, for protokit's
+  ic-tsopii44-adapter (feastorg/protokit#52). Pins follow datasheet 001-86188 Rev. *H,
+  Figure 1 and Pin Definitions: 1-5 A4-A0, 6 ~CE, 7-10 DQ0-DQ3, 11 VDD, 12 VSS, 13-16
+  DQ4-DQ7, 17 ~WE, 18-22 A17-A13, 23-27 A12-A8, 28 ~ZZ, 29-32 DQ8-DQ11, 33 VDD, 34 VSS,
+  35-38 DQ12-DQ15, 39 ~LB, 40 ~UB, 41 ~OE, 42-44 A7-A5. Address and control pins are
+  inputs, DQ bidirectional; pins 33 and 34 are hidden passive pins stacked on 11 and 12, as
+  KiCad's own TSOP-II memories have them. The footprint is KiCad's
+  `Package_SO:TSOP-II-44_10.16x18.41mm_P0.8mm`. It fits the datasheet's package 51-85087
+  (Figure 17: body 10.058-10.262 x 18.313-18.517 mm, lead tips 11.735-11.938 mm apart, feet
+  0.406-0.597 mm, leads 0.30-0.40 mm at 0.8 mm): its 0.55 mm lands run 4.825 to 6.35 mm off
+  centre, from inside the innermost heel (5.27 mm) to past the outermost lead tip (5.97 mm).
+  The CY7C1021BV33/CV33 64K x 16 SRAMs share the package, power and bus pins but differ in
+  pins 18-23 and 28 (A15-A12 on 18-21, NC on 22, 23 and 28) and in names (BHE/BLE for
+  UB/LB, I/O1-I/O16 for DQ0-DQ15); on a board laid out for those SRAMs, pin 28 (the
+  FM22L16's ZZ) must be tied high.
 - Nineteen prototyping footprints in `KMLib_Proto` and one logo in `KMLib_Aesthetic`, taken
   from the protokit boards that used them, so that those boards can link every proto footprint
   to this library (feastorg/protokit#4, #21). Each is the version most of the board's copies
