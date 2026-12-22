@@ -13,6 +13,13 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`
+  in `KMLib_Connectors`: straight 2.54 mm pin headers with every pad round, 1.4 mm on a
+  1.0 mm hole, for breadboard widgets whose pins sit at a routed edge (feastorg/protokit#55).
+  KiCad's stock headers have a square 1.7 mm pad 1, whose corner comes within 0.06 mm of a
+  strip end rounded about the pin, and 1.7 mm round pads come within 0.10 mm of an edge
+  0.95 mm from the pin; a 1.4 mm pad keeps 0.25 mm in both. The body outline and 3D model
+  follow KiCad's header; the silkscreen is a pin-1 bar only.
 - Nineteen prototyping footprints in `KMLib_Proto` and one logo in `KMLib_Aesthetic`, taken
   from the protokit boards that used them, so that those boards can link every proto footprint
   to this library (feastorg/protokit#4, #21). Each is the version most of the board's copies
