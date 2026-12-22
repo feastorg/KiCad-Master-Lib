@@ -3,10 +3,10 @@
 	(generator "pkidl")
 	(generator_version "0.1")
 	(layer "F.Cu")
-	(descr "Through-hole straight pin header, 1x01, 2.54 mm pitch, single row, round 1.4 mm pads on 1.0 mm holes for 0.64 mm square pins: pad 1 round too, so a pad 0.95 mm from a routed edge keeps 0.25 mm of board to it")
+	(descr "Through-hole straight pin header, 1x01, 2.54 mm pitch, single row, round 1.4 mm pads on 1.0 mm holes for 0.64 mm square pins: pad 1 round too, so a pad 0.95 mm from a routed edge keeps 0.25 mm of board to it; no silkscreen outline")
 	(tags "Through hole pin header THT 1x01 2.54mm single row round pad")
 	(property "Reference" "REF**"
-		(at 0 -2.33 0)
+		(at 0 -2.38 0)
 		(layer "F.SilkS")
 		(uuid "82436efe-b184-515c-b228-245cba52c582")
 		(effects
@@ -17,7 +17,7 @@
 		)
 	)
 	(property "Value" "PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm"
-		(at 0 2.33 0)
+		(at 0 2.38 0)
 		(layer "F.Fab")
 		(uuid "15ff7b49-58f0-5f04-acff-12ef14250d60")
 		(effects
@@ -103,19 +103,9 @@
 		(layer "F.Fab")
 		(uuid "d135f9e8-70af-5465-9910-17ddbe3dfc1c")
 	)
-	(fp_line
-		(start -1.33 -0.6)
-		(end -1.33 0.6)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "39f40cee-3a69-56b2-b316-e80be4b0362a")
-	)
 	(fp_rect
-		(start -1.75 -1.75)
-		(end 1.75 1.75)
+		(start -1.77 -1.77)
+		(end 1.77 1.77)
 		(stroke
 			(width 0.05)
 			(type solid)
