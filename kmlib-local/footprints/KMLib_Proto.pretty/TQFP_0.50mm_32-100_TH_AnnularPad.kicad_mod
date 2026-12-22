@@ -1939,7 +1939,7 @@
 	)
 	(pad "101" thru_hole circle
 		(at -16.51 -16.51)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -1947,7 +1947,7 @@
 	)
 	(pad "102" thru_hole circle
 		(at -20.32 -20.32)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -1967,7 +1967,7 @@
 	)
 	(pad "103" thru_hole circle
 		(at -16.51 16.51)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -1975,7 +1975,7 @@
 	)
 	(pad "104" thru_hole circle
 		(at -20.32 20.32)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -1989,7 +1989,7 @@
 	)
 	(pad "105" thru_hole circle
 		(at 16.51 16.51)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2009,7 +2009,7 @@
 	)
 	(pad "106" thru_hole circle
 		(at 20.32 20.32)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2017,7 +2017,7 @@
 	)
 	(pad "107" thru_hole circle
 		(at 16.51 -16.51)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2037,7 +2037,7 @@
 	)
 	(pad "108" thru_hole circle
 		(at 20.32 -20.32)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2045,7 +2045,7 @@
 	)
 	(pad "109" thru_hole circle
 		(at -15.24 -15.24)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2053,7 +2053,7 @@
 	)
 	(pad "110" thru_hole circle
 		(at 15.24 -15.24)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2061,7 +2061,7 @@
 	)
 	(pad "111" thru_hole circle
 		(at -15.24 15.24)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)
@@ -2069,7 +2069,7 @@
 	)
 	(pad "112" thru_hole circle
 		(at 15.24 15.24)
-		(size 1.7 1.7)
+		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask" "F.SilkS")
 		(remove_unused_layers no)

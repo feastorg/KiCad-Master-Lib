@@ -336,6 +336,13 @@ grouped by dated development era rather than by version.
 - `ADUM5010ARSZ-RL7_Isolated_DC-DC`: the GNDP and GNDISO pins were `power_out`, so tying
   a side's grounds together raised `pin_to_pin` ERC errors, and VISO was `unspecified`,
   so nothing drove the isolated supply. Grounds are now `power_in` and VISO `power_out`.
+- `KMLib_Proto:TQFP_0.50mm_32-100_TH_AnnularPad`: the twelve corner through-hole pads
+  (101-112) were 1.7 mm on 1.0 mm drills, 1.796 mm apart along each diagonal, so
+  neighbouring pads stood 0.096 mm apart. They are 1.5 mm now, 0.296 mm apart with a
+  0.25 mm annular ring. Drills and positions are unchanged. On protokit's
+  project-board-olimex-smt (feastorg/protokit#46), DRC (KiCad 10.0.8) no longer reports the
+  8 clearance and 8 solder-mask-bridge errors between corner pads, nor 24 silk_overlap
+  warnings where those pads, which carry F.SilkS, met the board's silk lines.
 
 ### Removed
 
