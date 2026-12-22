@@ -149,7 +149,7 @@
 		(start -16.48 -1.275)
 		(end -3.78 -1.275)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -159,7 +159,7 @@
 		(start -16.48 1.265)
 		(end -16.48 -1.275)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -169,7 +169,7 @@
 		(start -3.78 -1.275)
 		(end -3.78 1.265)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -179,7 +179,7 @@
 		(start -3.78 1.265)
 		(end -16.48 1.265)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -189,7 +189,7 @@
 		(start 6.38 -1.275)
 		(end 19.08 -1.275)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -199,7 +199,7 @@
 		(start 6.38 1.265)
 		(end 6.38 -1.275)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -209,7 +209,7 @@
 		(start 19.08 -1.275)
 		(end 19.08 1.265)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
@@ -219,7 +219,7 @@
 		(start 19.08 1.265)
 		(end 6.38 1.265)
 		(stroke
-			(width 0.15)
+			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
