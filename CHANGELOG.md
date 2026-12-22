@@ -389,6 +389,21 @@ grouped by dated development era rather than by version.
   (was 0.278); on protokit's protoplus, 5 node pairs on its top row, placed at 2.535 mm
   pitch, read 0.223 mm. Tabs, hole and pad sizes are unchanged, and the strips still abut
   their neighbours' strips (feastorg/protokit#48).
+- `SOIC_1.27mm_6Pad_SMD` in `KMLib_Proto`: the six pads were 0.6858 x 3.6 mm, running from
+  2.01 to 5.61 mm off centre, and on protokit's project-board-grid-smt each outer end stood
+  0.2396 mm from the 1.0 mm grid pad in line with it, under that board's 0.254 mm netclass.
+  They are 3.5 mm long now, centred at y ±3.76 (was ±3.81): the inner (heel) end stays at
+  2.01 mm, the outer (toe) end moves in to 5.51 mm, and the gap to the grid pad is
+  0.3396 mm. Copper, mask and paste openings each lose 0.1 mm at the toe. The heel stays
+  where it was because grid-smt places a `SOT-23_6Pad_SMD` site on the same centre, whose
+  pads end 1.70 mm off centre; KiCad's `SOIC-8_3.9x4.9mm_P1.27mm` land runs from 1.50 to
+  3.45 mm. The silkscreen outline was a 3.81 x 5.08 mm box (0.2 mm lines) drawn across all
+  six pads, and copies placed 3.81 mm apart overlapped it. It is now a body outline
+  between the pad rows: 3.3 x 3.71 mm at the line centres, 0.15 mm lines, 0.08 mm from the
+  pads' inner ends, open at the middle of each side so a reference text there does not
+  cross it, with a 0.3 mm chamfer at pin 1. On project-board-grid-smt (feastorg/protokit#45),
+  DRC (KiCad 10.0.8) no longer reports the 72 clearance errors, 168 silk_over_copper
+  warnings and 199 (its cap) silk_overlap warnings these copies caused.
 
 ### Removed
 
