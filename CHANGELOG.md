@@ -14,14 +14,15 @@ grouped by dated development era rather than by version.
 ### Added
 
 - `CUI_RCJ-041` in `KMLib_Connectors`: the Same Sky (formerly CUI Devices) RCJ-041 right-angle
-  RCA jack, drawn from the RCJ-04 series datasheet (rev 1.07, 10/15/2026), for protokit's
-  conn-rca and conn-combo-rca2-audio35-5p-2sw widgets (feastorg/protokit#50), which shared no
-  library for it. Pin 1, the sleeve, is a 1.3 x 2.5 mm slot across the axis, 4 mm behind the
+  RCA jack, moved here from protokit's conn-rca, which had kept it in its own library since
+  feastorg/protokit#41, so that conn-rca and conn-combo-rca2-audio35-5p-2sw
+  (feastorg/protokit#50) share it. It follows the RCJ-04 series datasheet (rev 1.07,
+  10/15/2026). Pin 1, the sleeve, is a 1.3 x 2.5 mm slot across the axis, 4 mm behind the
   housing front; pin 2, the centre contact, a 1.0 x 2.5 mm slot along the axis, 4.5 mm behind
   pin 1. The housing front sits on the board edge, and the board outline must draw the two
   1.8 x 1.7 mm notches for the housing's front tabs, 3.35 to 5.15 mm either side of the axis.
-  The footprint is the one conn-rca has carried in its own library since feastorg/protokit#41,
-  renamed; it has no 3D model.
+  The pads and graphics are conn-rca's, unchanged; only the name, description and tags are
+  new. It has no 3D model.
 - `PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`
   in `KMLib_Connectors`: straight 2.54 mm pin headers with every pad round, 1.4 mm on a
   1.0 mm hole, for breadboard widgets whose pins sit at a routed edge (feastorg/protokit#55).
