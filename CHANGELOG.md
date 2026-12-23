@@ -38,6 +38,25 @@ grouped by dated development era rather than by version.
   corners (1.27 mm radius), where KiCad's square 1.7 mm pad 1 would come within 0.07 mm
   of the edge. Written by the same generator, which reproduces the 1x01 and 1x05 byte
   for byte.
+- `PinHeader_1x08_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x10_P2.54mm_Vertical_RoundPad1.4mm`
+  in `KMLib_Connectors`: the 1x08 and 1x10 of the round-pad headers, for protokit's SOIC/TSSOP
+  adapters (feastorg/protokit#51), whose header rows end on the centres of the board's
+  rounded corners (1.27 mm radius): KiCad's square 1.7 mm pad 1 would come within 0.07 mm
+  of the edge, the round 1.4 mm pad keeps 0.57 mm. Written by the same generator, which
+  reproduces the 1x01, 1x03 and 1x05 byte for byte.
+- `SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm` in `KMLib_IC_SMD`: one land that takes a
+  16-pin SOIC of either body, 3.9 mm (JEDEC MS-012AC) or 7.5 mm (MS-013AA), for protokit's
+  SOIC-16 adapters (feastorg/protokit#51). The lands are those of the adapters' upstream
+  design (stefan-lochbrunner/breadboard-widgets, `SOIC-16NW`): 0.6 x 3.56 mm rectangles at
+  1.27 mm pitch, rows 7.56 mm apart, each running 2.0 to 5.56 mm from centre. A narrow
+  body's foot (MS-012, E 5.8-6.2 mm, L 0.40-1.27 mm) lands toe first: all of a 0.40 mm
+  foot, at least 0.9 mm of a 1.27 mm one, whose heel can fall up to 0.37 mm inboard of the
+  land (no heel fillet). The land reaches 0.235 mm past the wide body's lead tips at the
+  largest E (5.325 mm, MS-013 E 10.0-10.65 mm). The silkscreen,
+  fabrication outline, text and 3D model are KiCad's `SOIC-16W_7.5x10.3mm_P1.27mm` (the 3D
+  model shows the wide body); a second fabrication outline draws the 3.9 x 9.9 mm body. The
+  courtyard is 0.25 mm beyond the lands across the rows and beyond the wide body along them
+  (11.62 x 10.8 mm).
 - `PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`
   in `KMLib_Connectors`: straight 2.54 mm pin headers with every pad round, 1.4 mm on a
   1.0 mm hole, for breadboard widgets whose pins sit at a routed edge (feastorg/protokit#55).

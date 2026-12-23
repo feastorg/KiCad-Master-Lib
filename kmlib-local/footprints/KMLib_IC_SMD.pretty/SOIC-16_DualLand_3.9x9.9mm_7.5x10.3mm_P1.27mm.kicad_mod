@@ -1,0 +1,263 @@
+(footprint "SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm"
+	(version 20260206)
+	(generator "pkidl")
+	(generator_version "0.1")
+	(layer "F.Cu")
+	(descr "SOIC, 16 pin, one land for either body: 3.9 mm (JEDEC MS-012AC) or 7.5 mm (JEDEC MS-013AA). 0.6 x 3.56 mm lands 2.0 to 5.56 mm from centre, 1.27 mm pitch, as stefan-lochbrunner/breadboard-widgets' SOIC-16NW; graphics, text and 3D model are KiCad's SOIC-16W_7.5x10.3mm_P1.27mm, plus the 3.9 mm body's fabrication outline")
+	(tags "SOIC SO 16 narrow wide dual land breakout")
+	(property "Reference" "REF**"
+		(at 0 -6.1 0)
+		(layer "F.SilkS")
+		(uuid "80f38b26-61f7-54a2-a040-a70aa19432d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm"
+		(at 0 6.1 0)
+		(layer "F.Fab")
+		(uuid "ef05e74a-8706-52c5-8773-1b7d0269cd14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.86 -5.26)
+		(end 3.86 -5.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a43635f-86b9-5f40-8005-1b2d97bc57c6")
+	)
+	(fp_line
+		(start -3.86 -5.005)
+		(end -3.86 -5.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "109e5560-7799-5299-bb3f-88bc0eb18d1a")
+	)
+	(fp_line
+		(start -3.86 5.26)
+		(end -3.86 5.005)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ecff4db-3156-527e-92fb-5136ab32dc58")
+	)
+	(fp_line
+		(start 3.86 -5.26)
+		(end 3.86 -5.005)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4bd481e9-81ac-5c69-876b-854c94d1fcb9")
+	)
+	(fp_line
+		(start 3.86 5.005)
+		(end 3.86 5.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "33819349-1f9b-5b8d-ab71-7d404264c915")
+	)
+	(fp_line
+		(start 3.86 5.26)
+		(end -3.86 5.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b467a07e-16a8-5584-ab96-b155c68c21d4")
+	)
+	(fp_poly
+		(pts
+			(xy -4.65 -5.01)
+			(xy -4.99 -5.48)
+			(xy -4.31 -5.48)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d0044c07-0c34-5b71-a26d-e535e9996532")
+	)
+	(fp_poly
+		(pts
+			(xy -2.75 -5.15)
+			(xy 3.75 -5.15)
+			(xy 3.75 5.15)
+			(xy -3.75 5.15)
+			(xy -3.75 -4.15)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3145666c-88f6-52c6-9190-1531a2d51971")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+		(uuid "0b2b9268-d85b-56ce-9751-4c1742b31576")
+	)
+	(fp_rect
+		(start -5.81 -5.4)
+		(end 5.81 5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4d041bc3-4a8d-5691-9660-2226a7702387")
+	)
+	(fp_rect
+		(start -1.95 -4.95)
+		(end 1.95 4.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5a167c14-1964-53f4-bd32-d9eec1cae21c")
+	)
+	(pad "1" smd rect
+		(at -3.78 -4.445)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4888d697-0ef0-5f54-ba49-ade13578bff9")
+	)
+	(pad "2" smd rect
+		(at -3.78 -3.175)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2cfd0eba-afba-555a-a6ab-d782df5a6fb3")
+	)
+	(pad "3" smd rect
+		(at -3.78 -1.905)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "947af200-3c7a-58c3-b631-c28d575f00ef")
+	)
+	(pad "4" smd rect
+		(at -3.78 -0.635)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "391a8865-e8f5-505c-9e98-5cf86af9d51a")
+	)
+	(pad "5" smd rect
+		(at -3.78 0.635)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f7934017-eefc-5849-9afa-f88bc0be1ed7")
+	)
+	(pad "6" smd rect
+		(at -3.78 1.905)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5dddb18f-821b-543f-8c9c-75ea5ca50d73")
+	)
+	(pad "7" smd rect
+		(at -3.78 3.175)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "de27ce40-463e-53d8-b373-cf5d0c81e401")
+	)
+	(pad "8" smd rect
+		(at -3.78 4.445)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9ae428dc-a47f-54a6-8700-c3b4ef9bb2c2")
+	)
+	(pad "9" smd rect
+		(at 3.78 4.445)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c859acf4-c0d7-57e5-8dc8-5868b04c8773")
+	)
+	(pad "10" smd rect
+		(at 3.78 3.175)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "16908f28-678b-50f3-865a-81692b842b1b")
+	)
+	(pad "11" smd rect
+		(at 3.78 1.905)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c2e2ab32-4fad-5bcf-be44-e5c65ef7d4e7")
+	)
+	(pad "12" smd rect
+		(at 3.78 0.635)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ded2e576-ec8c-56d7-9d5c-ee1a4b3747ab")
+	)
+	(pad "13" smd rect
+		(at 3.78 -0.635)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "aa94d596-3142-51cf-8153-74bfba3c26b5")
+	)
+	(pad "14" smd rect
+		(at 3.78 -1.905)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "43fb1a05-fa7e-5b28-ac86-b8b89f0eedd1")
+	)
+	(pad "15" smd rect
+		(at 3.78 -3.175)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "52bb9de3-bee9-595e-a07a-638b3abc842c")
+	)
+	(pad "16" smd rect
+		(at 3.78 -4.445)
+		(size 3.56 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c0d6566f-767a-5300-9cd5-187b5420770a")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-16W_7.5x10.3mm_P1.27mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
