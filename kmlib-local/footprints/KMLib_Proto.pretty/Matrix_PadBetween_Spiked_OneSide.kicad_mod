@@ -52,7 +52,7 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr smd board_only exclude_from_pos_files exclude_from_bom)
 	(pad "1" smd trapezoid
 		(at -0.26 0.44 45)
 		(size 0.2475 0.2475)

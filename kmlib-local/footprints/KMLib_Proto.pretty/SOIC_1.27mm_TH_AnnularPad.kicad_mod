@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
 	(pad "1" thru_hole rect
 		(at -15.24 0)
 		(size 1.6 1.6)
