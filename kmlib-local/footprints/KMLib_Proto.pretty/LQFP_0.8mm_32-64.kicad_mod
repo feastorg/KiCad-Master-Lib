@@ -53,7 +53,7 @@
 			(justify mirror)
 		)
 	)
-	(attr smd board_only exclude_from_pos_files exclude_from_bom)
+	(attr smd exclude_from_pos_files)
 	(fp_line
 		(start -7.125 -7.125)
 		(end -7.125 -6.525)

@@ -51,7 +51,7 @@
 			)
 		)
 	)
-	(attr smd board_only exclude_from_pos_files exclude_from_bom)
+	(attr smd exclude_from_pos_files)
 	(fp_line
 		(start -2.25044 -1.30048)
 		(end -2.25044 0.50038)

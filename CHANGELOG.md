@@ -325,8 +325,8 @@ grouped by dated development era rather than by version.
   only in the 24-pin VQFN, and the 20-pin HTSSOP with adjustable OVP is the TPS26631
   (SLVSE94G, table 5-1). Pins, footprint and graphics are unchanged. Slice_STPC uses the
   symbol and moves to the new name on its own. (#49)
-- 36 prototyping lands in `KMLib_Proto` carry `board_only`, `exclude_from_pos_files` and
-  `exclude_from_bom`. They have nothing to place, and KiBot cannot filter a footprint
+- 36 prototyping lands in `KMLib_Proto` carry `exclude_from_pos_files`. They have nothing to
+  place, and KiBot cannot filter a footprint
   whose reference is blank or has no number, so they went into JLC's placement file:
   Slice_PRTO_SMT_S2L had 39 there. The seven
   that take a connector, card socket, header or button keep their attributes.

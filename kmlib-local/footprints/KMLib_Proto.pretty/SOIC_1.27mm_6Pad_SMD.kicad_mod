@@ -52,7 +52,7 @@
 			)
 		)
 	)
-	(attr smd board_only exclude_from_pos_files exclude_from_bom)
+	(attr smd exclude_from_pos_files)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.35 1.855)

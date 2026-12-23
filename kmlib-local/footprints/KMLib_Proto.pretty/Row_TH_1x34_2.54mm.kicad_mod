@@ -51,7 +51,7 @@
 			)
 		)
 	)
-	(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
+	(attr through_hole exclude_from_pos_files)
 	(duplicate_pad_numbers_are_jumpers no)
 	(pad "1" thru_hole circle
 		(at 0 0)
