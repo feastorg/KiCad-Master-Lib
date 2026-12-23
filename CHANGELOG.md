@@ -13,6 +13,18 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `LM74800QDRRRQ1_Ideal_Diode_Controller` in `KMLib_IC_Power`: TI's LM74800-Q1 controller for two
+  back-to-back N-channel MOSFETs, an ideal diode and a load switch in one, for Slice_SERV's
+  external servo supply (feastorg/Slice_SERV#2); neither KiCad's stock libraries nor this one
+  has an LM7480 symbol. Pins follow datasheet SNOSD95C, Table 6-1 (DRR-12, WSON): 1 DGATE,
+  2 A, 3 VSNS, 4 SW, 5 OV, 6 EN/UVLO, 7 GND, 8 HGATE, 9 OUT, 10 VS, 11 CAP, 12 C, 13 RTN. RTN is
+  the exposed pad and a no-connect pin: tying it to ground defeats the reverse polarity
+  protection (section 10.4). The gate and MOSFET pins sit on the top edge in the order of the
+  two MOSFETs above them. The footprint is KiCad's
+  `Package_SON:WSON-12-1EP_3x3mm_P0.5mm_EP1.5x2.5mm`. Against TI's land pattern DRR0012E its
+  exposed pad is 1.5 mm wide where TI draws 1.3 mm, and its terminal pads are 0.875 mm long
+  where TI draws 0.62 mm; pitch, pad width and exposed pad length are the same, and 0.25 mm
+  stays between the exposed pad and the terminals.
 - `TPS2553DBVR_Current_Limited_Switch` in `KMLib_IC_Power`: TI's TPS2553 current-limited
   power switch in SOT-23-6, for Slice_USBP's port switches (feastorg/Slice_USBP#2); neither
   KiCad's stock libraries nor this one has a TPS2552/3 symbol. Pins follow datasheet
