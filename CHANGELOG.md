@@ -13,6 +13,12 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `TPS2553DBVR_Current_Limited_Switch` in `KMLib_IC_Power`: TI's TPS2553 current-limited
+  power switch in SOT-23-6, for Slice_USBP's port switches (feastorg/Slice_USBP#2); neither
+  KiCad's stock libraries nor this one has a TPS2552/3 symbol. Pins follow datasheet
+  SLVS841G, Table 5-1 (TPS2553, SOT-23 column): 1 IN, 2 GND, 3 EN, 4 FAULT, 5 ILIM, 6 OUT.
+  IN and GND are power inputs, OUT a power output, EN an input, FAULT open collector, ILIM
+  passive. The footprint is KiCad's `Package_TO_SOT_SMD:SOT-23-6`.
 - `PinHeader_2x02_P2.54mm_Vertical_RoundPad1.4mm` in `KMLib_Connectors`: the first double-row
   round-pad header, for protokit's prog-atmega328-attiny-isp (feastorg/protokit#83), whose
   2x2 power header has pad 1 on the centre of a rounded board corner (1.27 mm radius):
