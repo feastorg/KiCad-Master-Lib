@@ -4513,7 +4513,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TPS26630PWP_eFuse"
+	(symbol "TPS26631PWP_eFuse"
 		(pin_names
 			(offset 1.016)
 		)
@@ -4533,7 +4533,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPS26630PWP_eFuse"
+		(property "Value" "TPS26631PWP_eFuse"
 			(at -10.16 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4577,7 +4577,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "eFuse hot-swap TPS2663 TPS26630 reverse polarity current limit"
+		(property "ki_keywords" "eFuse hot-swap TPS2663 TPS26631 reverse polarity current limit"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4599,7 +4599,7 @@
 				)
 			)
 		)
-		(symbol "TPS26630PWP_eFuse_0_1"
+		(symbol "TPS26631PWP_eFuse_0_1"
 			(rectangle
 				(start -10.16 15.24)
 				(end 10.16 -17.78)
@@ -4612,7 +4612,7 @@
 				)
 			)
 		)
-		(symbol "TPS26630PWP_eFuse_1_1"
+		(symbol "TPS26631PWP_eFuse_1_1"
 			(pin power_in line
 				(at -12.7 12.7 0)
 				(length 2.54)
