@@ -372,6 +372,20 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- 251 pads in 17 `KMLib_Proto` footprints listed `F.SilkS` among their layers, which prints
+  each pad's own shape in silkscreen: `0805_Compact_TH_SquarePad`,
+  `1206_HandSolder_Dual_TH_AnnularPad`, `Grid_TH_SquarePad_4x3_2.54mm`,
+  `Grid_TH_SquarePad_4x4_2.54mm`, `Grid_TH_SquarePad_5x4_2.54mm`, `Hole_TH_2.0mm_Pad3.0mm`,
+  `JTAG_Connector_2x5`, `Mini-B_USB_NOSILK`, `Pad_TH_2.0mm_Square_Drill0.9mm`,
+  `SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad`, `SOIC_1.27mm_TH_AnnularPad`,
+  `SOT-23-6_TH_AnnularPad`, `SOT89-3_TH_AnnularPad`, `SSOP_0.65mm_TH_AnnularPad`,
+  `Tactile_Button_TH_AnnularPad`, `TQFP_0.50mm_32-100_TH_AnnularPad` and
+  `UEXT-M_Connector_2x5`. A plot that subtracts the mask from silkscreen, as protokit's fab
+  outputs do, clips that shape away at the pad's own mask opening; a plot that does not
+  prints it. KiCad's DRC reports every such pad as `silk_over_copper` on a board with a
+  solder mask minimum web: 905 on protokit's project-board-olimex-smt, above DRC's limit
+  of 199 a type, so a real silkscreen fault could not show (feastorg/protokit#92). Those
+  pads are now on `*.Cu` and `*.Mask` only.
 - `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
   offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
   sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
