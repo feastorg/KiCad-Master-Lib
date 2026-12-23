@@ -23,7 +23,7 @@ grouped by dated development era rather than by version.
   generator, which reproduces the 1x01, 1x03, 1x05, 1x08 and 1x10 byte for byte.
 - `Pad_SMD_1.0mm_Square_NoPaste` in `KMLib_Proto`: `Pad_SMD_1.0mm_Square` without its solder
   paste opening (pad on F.Cu and F.Mask only), for prototyping pads that a stencil should leave
-  bare, as on protokit's SOIC/TSSOP proto widgets (feastorg/protokit#51), which carry 98 to 186
+  bare, as on protokit's SOIC/TSSOP proto widgets (feastorg/protokit#51), which carry 97 to 185
   of them. Otherwise the same footprint: 1.00076 mm square, no courtyard, references hidden.
 - `CUI_RCJ-041` in `KMLib_Connectors`: the Same Sky (formerly CUI Devices) RCJ-041 right-angle
   RCA jack, moved here from protokit's conn-rca, which had kept it in its own library since
