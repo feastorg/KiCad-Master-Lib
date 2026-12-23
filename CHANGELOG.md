@@ -13,6 +13,14 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `PinHeader_2x02_P2.54mm_Vertical_RoundPad1.4mm` in `KMLib_Connectors`: the first double-row
+  round-pad header, for protokit's prog-atmega328-attiny-isp (feastorg/protokit#83), whose
+  2x2 power header has pad 1 on the centre of a rounded board corner (1.27 mm radius):
+  KiCad's square 1.7 mm pad 1 comes within 0.07 mm of the edge there, the round 1.4 mm pad
+  keeps 0.57 mm. Every pad is round, 1.4 mm on a 1.0 mm hole, numbered as KiCad's
+  `PinHeader_2x02_P2.54mm_Vertical` (1 and 2 across the first row), with no silkscreen; the
+  fabrication outline, courtyard, text and 3D model are KiCad's. Written by the same
+  generator, which reproduces the 1x01, 1x03, 1x05, 1x08 and 1x10 byte for byte.
 - `Pad_SMD_1.0mm_Square_NoPaste` in `KMLib_Proto`: `Pad_SMD_1.0mm_Square` without its solder
   paste opening (pad on F.Cu and F.Mask only), for prototyping pads that a stencil should leave
   bare, as on protokit's SOIC/TSSOP proto widgets (feastorg/protokit#51), which carry 98 to 186
