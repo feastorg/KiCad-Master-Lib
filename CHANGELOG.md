@@ -38,6 +38,12 @@ grouped by dated development era rather than by version.
   corners (1.27 mm radius), where KiCad's square 1.7 mm pad 1 would come within 0.07 mm
   of the edge. Written by the same generator, which reproduces the 1x01 and 1x05 byte
   for byte.
+- `PinHeader_1x08_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x10_P2.54mm_Vertical_RoundPad1.4mm`
+  in `KMLib_Connectors`: the 1x08 and 1x10 of the round-pad headers, for protokit's SOIC/TSSOP
+  adapters (feastorg/protokit#51), whose header rows end on the centres of the board's
+  rounded corners (1.27 mm radius): KiCad's square 1.7 mm pad 1 would come within 0.07 mm
+  of the edge, the round 1.4 mm pad keeps 0.57 mm. Written by the same generator, which
+  reproduces the 1x01, 1x03 and 1x05 byte for byte.
 - `PinHeader_1x01_P2.54mm_Vertical_RoundPad1.4mm` and `PinHeader_1x05_P2.54mm_Vertical_RoundPad1.4mm`
   in `KMLib_Connectors`: straight 2.54 mm pin headers with every pad round, 1.4 mm on a
   1.0 mm hole, for breadboard widgets whose pins sit at a routed edge (feastorg/protokit#55).
