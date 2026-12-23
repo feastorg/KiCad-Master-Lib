@@ -48,9 +48,11 @@ grouped by dated development era rather than by version.
   16-pin SOIC of either body, 3.9 mm (JEDEC MS-012AC) or 7.5 mm (MS-013AA), for protokit's
   SOIC-16 adapters (feastorg/protokit#51). The lands are those of the adapters' upstream
   design (stefan-lochbrunner/breadboard-widgets, `SOIC-16NW`): 0.6 x 3.56 mm rectangles at
-  1.27 mm pitch, rows 7.56 mm apart, each running 2.0 to 5.56 mm from centre: under the
-  narrow body's feet (lead tips at most 3.1 mm from centre, MS-012 E 5.8-6.2 mm) and past
-  the wide body's lead tips (at most 5.325 mm, MS-013 E 10.0-10.65 mm). The silkscreen,
+  1.27 mm pitch, rows 7.56 mm apart, each running 2.0 to 5.56 mm from centre. A narrow
+  body's foot (MS-012, E 5.8-6.2 mm, L 0.40-1.27 mm) lands toe first: all of a 0.40 mm
+  foot, at least 0.9 mm of a 1.27 mm one, whose heel can fall up to 0.37 mm inboard of the
+  land (no heel fillet). The land reaches 0.235 mm past the wide body's lead tips at the
+  largest E (5.325 mm, MS-013 E 10.0-10.65 mm). The silkscreen,
   fabrication outline, text and 3D model are KiCad's `SOIC-16W_7.5x10.3mm_P1.27mm` (the 3D
   model shows the wide body); a second fabrication outline draws the 3.9 x 9.9 mm body. The
   courtyard is 0.25 mm beyond the lands across the rows and beyond the wide body along them
