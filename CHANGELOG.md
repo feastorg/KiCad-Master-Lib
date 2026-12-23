@@ -326,8 +326,9 @@ grouped by dated development era rather than by version.
   (SLVSE94G, table 5-1). Pins, footprint and graphics are unchanged. Slice_STPC uses the
   symbol and moves to the new name on its own. (#49)
 - 36 prototyping lands in `KMLib_Proto` carry `board_only`, `exclude_from_pos_files` and
-  `exclude_from_bom`. They have no schematic symbol and nothing to place, and without the
-  flags KiBot lists them in JLC's placement file: Slice_PRTO_SMT_S2L had 39 there. The seven
+  `exclude_from_bom`. They have nothing to place, and KiBot cannot filter a footprint
+  whose reference is blank or has no number, so they went into JLC's placement file:
+  Slice_PRTO_SMT_S2L had 39 there. The seven
   that take a connector, card socket, header or button keep their attributes.
 - `KMLib_Mounting:Thermal_Pad` is excluded from position files and the BOM: it is a copper
   heatsink land with no part placed on it or bought for it, so pick-and-place, the BOM and
