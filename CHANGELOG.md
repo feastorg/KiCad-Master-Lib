@@ -23,7 +23,8 @@ grouped by dated development era rather than by version.
   two 1x08 sockets, for Slice_STPC and Slice_STEP. It is KiCad 10's
   `Module:Pololu_Breakout-16_15.2x20.3mm` with 1.02 mm holes in place of 0.8 mm. Sullins gives
   1.02 mm for the PPTC081LFBN-RC, whose 0.75 x 0.40 mm tails are 0.85 mm across the corners and do
-  not enter a 0.8 mm hole. The pads stay 1.6 mm, a 0.29 mm ring.
+  not enter a 0.8 mm hole. The pads stay 1.6 mm, a 0.29 mm ring. The 3D model shows the module
+  without its sockets.
 - `TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm` in `KMLib_Connectors`: KiCad 10's
   `TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal` with 1.2 mm holes in place of 1.1 mm, for the
   Dorabo DB125-2.54-4P on Slice_STPC. Dorabo's drawing gives 1.20 mm for its 0.85 x 0.50 mm pin.
@@ -361,6 +362,10 @@ grouped by dated development era rather than by version.
 
 ### Changed
 
+- README and `LICENSE-kicad-footprints.md`: 18 footprints in `kmlib-local/` are modified copies of
+  KiCad's and stay under CC-BY-SA 4.0 with KiCad's exception for designs. The README said CC0 for
+  all but `vendor/`. It names each one, its source and what changed. The licence text is the one that
+  comes with KiCad's footprint library.
 - `TPS26630PWP_eFuse` in `KMLib_IC_Power` is now `TPS26631PWP_eFuse`: TI makes the TPS26630
   only in the 24-pin VQFN, and the 20-pin HTSSOP with adjustable OVP is the TPS26631
   (SLVSE94G, table 5-1). Pins, footprint and graphics are unchanged. Slice_STPC uses the

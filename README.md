@@ -130,3 +130,27 @@ Exclusion is by file extension rather than by directory on purpose: some upstrea
 
 CC0-1.0 license is for this repo ONLY. Vendored libraries under `vendor/` retain their
 own licences — see [`vendor.yaml`](vendor.yaml) and each library's own licence file.
+
+Some footprints in `kmlib-local/` are modified copies of KiCad's own, and stay under CC-BY-SA 4.0
+with KiCad's exception for designs ([KiCad library licence](https://www.kicad.org/libraries/license/)).
+KiCad's text is in [`LICENSE-kicad-footprints.md`](LICENSE-kicad-footprints.md).
+
+- `Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm`,
+  `TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm`,
+  `TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_D1.4mm` and
+  `TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal_D1.4mm`.
+  Changed: the holes, names and descriptions.
+- `Arduino_Nano` (KiCad's `Arduino_Nano_WithMountingHoles`) and `Arduino_Nano_Headers` (KiCad's
+  `Arduino_Nano`). Changed: the names and 3D models, and the first has no mounting holes.
+- `TO-220-11_P3.4x5.08mm_StaggerOdd_Lead8.45mm_TabDown`. Changed: the 3D model.
+- `HRO_TYPE-C-31-M-12` (`USB_C_Receptacle_HRO_TYPE-C-31-M-12`). Changed: the rear shell slots and
+  their pads, the side silkscreen, name and description, and no 3D model.
+- `POWERPAK_SO-8_DUAL_VIS` (`PowerPAK_SO-8_Dual`). Changed: the pad numbers, the drain pads' size
+  and position, name and description.
+- `Abracon_AOTA-B201610S` (`L_Abracon_AOTA-B201610S`). Changed: the name and description, and no 3D
+  model.
+- `PinHeader_…_P2.54mm_Vertical_RoundPad1.4mm`, 1x01, 1x03, 1x05, 1x08, 1x10 and 2x02
+  (`PinHeader_…_P2.54mm_Vertical`). Changed: the pads, name and description, and no silkscreen.
+- `MQ-xx_Winsen_6pin` (`MQ-6`). The pads, courtyard and fabrication layer are KiCad's.
+- `SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm` (`SOIC-16W_7.5x10.3mm_P1.27mm`). The silkscreen and
+  wide-body outline are KiCad's; the pads are not.

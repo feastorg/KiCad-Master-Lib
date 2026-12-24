@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Pololu Breakout 16-pin 15.2x20.3mm on two 1x08 2.54 mm sockets, Sullins PPTC081LFBN-RC: 1.02 mm holes for 0.75x0.40 mm tails")
+	(descr "Pololu Breakout 16-pin 15.2x20.3mm on two 1x08 2.54 mm sockets, Sullins PPTC081LFBN-RC: 1.02 mm holes for 0.75x0.40 mm tails. The 3D model shows the module without its sockets.")
 	(tags "Pololu Breakout StepStick socket")
 	(property "Reference" "REF**"
 		(at 6.35 -2.54 0)
