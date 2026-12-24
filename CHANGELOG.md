@@ -372,6 +372,16 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `Matrix_PadBetween_Spiked` and `Matrix_CenterPad_Spiked` in `KMLib_Proto`: each was one SMD
+  pad on `*.Cu`, copper on both faces with no hole, which KiCad's DRC flags on every copy as
+  `padstack` ("SMD pad has copper on both sides of the board"). protokit's two-sided matrix
+  boards place 437 to 1213 of them, so the warning sat at DRC's limit of 199 a type and a
+  real padstack fault could not show (feastorg/protokit#92). Each is now two pads numbered
+  "1", one on F.Cu and F.Mask and one on B.Cu and B.Mask, with the same shape. The copper,
+  mask and paste a board plots are unchanged. One behaviour changes: with a net on the pads,
+  KiCad now reports the two faces as unconnected, which is right, as there is no hole to join
+  them; the old `*.Cu` pad joined them. protokit's boards have no nets, so it does not arise
+  there.
 - `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
   offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
   sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
