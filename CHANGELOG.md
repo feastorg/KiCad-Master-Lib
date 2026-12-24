@@ -385,6 +385,11 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `RS_20_ADI`, `RS_20_ADI-L` and `RS_20_ADI-M` in `KMLib_IC_SMD`: black silkscreen squares stood
+  beside pins 10 and 20, as Ultra Librarian marks every tenth pin, and pin 1 had only a small `*`.
+  The squares are gone, and a filled triangle above pin 1 replaces the `*`. Pads, courtyard and
+  fabrication layer are unchanged. Pin 1 is the top left pin with the notch up, as in Figure 3 of
+  the ADuM5010 datasheet (Rev. C).
 - 251 pads in 17 `KMLib_Proto` footprints listed `F.SilkS` among their layers, which prints
   each pad's own shape in silkscreen: `0805_Compact_TH_SquarePad`,
   `1206_HandSolder_Dual_TH_AnnularPad`, `Grid_TH_SquarePad_4x3_2.54mm`,

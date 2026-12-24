@@ -113,30 +113,6 @@
 		(layer "F.SilkS")
 		(uuid "573eeadd-ca9c-4e87-9d34-22c44d56618e")
 	)
-	(fp_poly
-		(pts
-			(xy -4.9657 2.734498) (xy -4.9657 3.115498) (xy -4.7117 3.115498) (xy -4.7117 2.734498)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "72dc7b03-8d9a-4d47-959e-b20d5d69b737")
-	)
-	(fp_poly
-		(pts
-			(xy 4.9657 -3.115498) (xy 4.9657 -2.734498) (xy 4.7117 -2.734498) (xy 4.7117 -3.115498)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "bdd83fb8-48a0-419f-b068-b7fc2cdb19c0")
-	)
 	(fp_line
 		(start -4.7117 -3.3949)
 		(end -3.048 -3.3949)
@@ -1108,16 +1084,19 @@
 		(layer "F.Fab")
 		(uuid "534d7467-80f2-45c0-9220-b31e6c8196fd")
 	)
-	(fp_text user "*"
-		(at -3.8862 -4.499801 0)
-		(layer "F.SilkS")
-		(uuid "9fcf87fe-1c85-474c-b608-3d332f4c0a82")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
+	(fp_poly
+		(pts
+			(xy -3.9 -3.46)
+			(xy -4.24 -3.93)
+			(xy -3.56 -3.93)
 		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "47cd705f-a0c4-5b6f-aa8e-f81b9f780292")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
