@@ -385,6 +385,8 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- `DWV0008A` and `RDN0011A-MFG` in `KMLib_IC_SMD` printed the texts "Designator170" and
+  "Designator46" on the silkscreen, left over from their import. The texts are gone.
 - Pin 1 and polarity marks in five more footprints and their variants. No pads change.
   - `CD4060BM`, `CP_16_19_ADI` and their `-L` and `-M` variants: the black square beside pin 10 is
     gone. Their `*` at pin 1 stays.
