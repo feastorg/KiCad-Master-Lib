@@ -133,18 +133,6 @@
 		(layer "F.SilkS")
 		(uuid "58710a32-538b-4f44-8dae-042fb458814e")
 	)
-	(fp_poly
-		(pts
-			(xy 2.8067 0.134501) (xy 2.8067 0.515501) (xy 2.5527 0.515501) (xy 2.5527 0.134501)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "2cdef44f-f211-41fc-a967-95c7f95e8395")
-	)
 	(fp_line
 		(start -2.5527 -1.3814)
 		(end -2.2479 -1.3814)

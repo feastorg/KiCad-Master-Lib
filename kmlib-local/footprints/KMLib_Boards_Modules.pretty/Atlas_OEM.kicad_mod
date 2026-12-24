@@ -299,6 +299,20 @@
 		(layer "F.CrtYd")
 		(uuid "dffe9ddf-d392-4538-a877-337ecc51181b")
 	)
+	(fp_poly
+		(pts
+			(xy -1.75 -10.1)
+			(xy -2.6 -10.6)
+			(xy -2.6 -9.6)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ef2196ba-5806-5ba9-8ba2-d32010327183")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)

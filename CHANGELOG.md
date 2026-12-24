@@ -385,6 +385,18 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- Pin 1 and polarity marks in five more footprints and their variants. No pads change.
+  - `CD4060BM`, `CP_16_19_ADI` and their `-L` and `-M` variants: the black square beside pin 10 is
+    gone. Their `*` at pin 1 stays.
+  - `QFN-24_ALM`: a triangle beside pin 1. It had no mark on the silkscreen.
+  - `Atlas_OEM`: a triangle beside pin 1 (P1), outside the module. A module also fits turned by 180°.
+  - `CP_Radial_D8.0mm_P3.50mm_Horizontal`: a second `+` beside the + pad. The first one is under the
+    capacitor's body once it lies down.
+- `RS_20_ADI`, `RS_20_ADI-L` and `RS_20_ADI-M` in `KMLib_IC_SMD`: black silkscreen squares stood
+  beside pins 10 and 20, as Ultra Librarian marks every tenth pin, and pin 1 had only a small `*`.
+  The squares are gone, and a filled triangle above pin 1 replaces the `*`. Pads, courtyard and
+  fabrication layer are unchanged. Pin 1 is the top left pin with the notch up, as in Figure 3 of
+  the ADuM5010 datasheet (Rev. C).
 - 251 pads in 17 `KMLib_Proto` footprints listed `F.SilkS` among their layers, which prints
   each pad's own shape in silkscreen: `0805_Compact_TH_SquarePad`,
   `1206_HandSolder_Dual_TH_AnnularPad`, `Grid_TH_SquarePad_4x3_2.54mm`,
