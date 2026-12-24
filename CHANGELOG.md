@@ -13,6 +13,10 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `Abracon_AOTA-B201610S` in `KMLib_Passives_SMD`: Abracon's 2.0 x 1.6 mm inductor, for the core
+  regulator of nano-2354b's RP2354B. It is KiCad 10.0.8's `Inductor_SMD:L_Abracon_AOTA-B201610S`
+  with the same pads, silkscreen and courtyard and no 3D model: the KiCad 10.0.4 image that CI
+  runs does not have that footprint. The part has a marked end, which a board must show itself.
 - `TPS2553DBVR_Current_Limited_Switch` in `KMLib_IC_Power`: TI's TPS2553 current-limited
   power switch in SOT-23-6, for Slice_USBP's port switches (feastorg/Slice_USBP#2); neither
   KiCad's stock libraries nor this one has a TPS2552/3 symbol. Pins follow datasheet
