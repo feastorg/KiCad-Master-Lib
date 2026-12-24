@@ -421,9 +421,15 @@ grouped by dated development era rather than by version.
   (jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-24), and their pins then do not go in or
   barely do. Positions and pad numbers are unchanged.
   - `03154311010` in `KMLib_Connectors`: pads 1 and G1 from 0.9 to 1.0 mm holes and from 1.4 to 1.5 mm
-    pads, a 0.25 mm ring, 1.04 mm between them. The ground pin is 0.356 x 0.762 mm in the 3D model,
-    0.84 mm across the corners, and a 0.9 mm hole can be 0.82 mm. Slice_AQDO, Slice_AQEC, Slice_AQOR
-    and Slice_AQPH use it.
+    pads, a 0.25 mm ring, 1.04 mm between them. Amphenol's drawing 31-5431-1010 rev E asks for 0.9 mm;
+    1.0 mm is on purpose, because a 0.9 mm hole can be 0.82 mm. The signal pin, on pad 1, is 0.76 mm
+    round in the drawing, 0.86 mm at its general tolerance of 0.1 mm. In the 3D model it is flat, 0.356 x
+    0.762 mm, 0.84 mm across the corners. The ground pin, on G1, is 0.72 mm in both. Slice_AQDO,
+    Slice_AQEC, Slice_AQOR and Slice_AQPH use it.
+    The 3D model is not an exact copy of the 1010: its two pins come down 13.55 mm behind the posts, where
+    the drawing and the footprint have 5.08 mm, and its posts are round, not forked. Its body, thread and
+    front face are where the drawing puts them, within 0.4 mm, and the back of the body within 1.1 mm. I keep
+    it, with its offset, because the case takes the panel notch's height from it.
   - `1990973` in `KMLib_Connectors`: holes from 1.2 to 1.3 mm. Phoenix gives 1.2 mm for the hole and no
     pin size. With 0.8 mm square pins, as our 3D model draws them, the corners are 1.13 mm apart and a
     1.2 mm hole can be 1.12 mm. The pads stay 2.4 mm, a 0.55 mm ring. Slice_HEAT, Slice_IOCT,
