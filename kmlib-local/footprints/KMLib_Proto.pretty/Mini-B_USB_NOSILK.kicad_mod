@@ -56,14 +56,14 @@
 		(at 0.8509 -2.19964)
 		(size 0.89916 0.89916)
 		(drill 0.89916)
-		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(layers "*.Cu" "*.Mask")
 		(uuid "70b2a0b8-4f38-4687-b26b-e41f8d53e9a4")
 	)
 	(pad "" np_thru_hole circle
 		(at 0.8509 2.19964)
 		(size 0.89916 0.89916)
 		(drill 0.89916)
-		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(layers "*.Cu" "*.Mask")
 		(uuid "33770ffe-d6bb-4bf8-86a1-d725b7939d78")
 	)
 	(pad "1" smd rect
