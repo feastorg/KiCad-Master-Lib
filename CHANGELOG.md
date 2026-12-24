@@ -13,6 +13,18 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal_D1.2mm` and
+  `TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal_D1.2mm` in `KMLib_Connectors`: KiCad
+  10's footprints with 1.2 mm holes in place of 1.1 mm. KiCad's 3D model draws the pin 0.9 x 0.5 mm,
+  1.03 mm across the corners, and a 1.1 mm hole can come out at 1.02 mm. I have no Phoenix drawing of
+  the pin. The pads stay 2.2 mm, a 0.50 mm ring. For Slice_RLHT (1725656) and Slice_RLAY (1725672).
+  On the two-pole one, KiCad's model has two 1.1 mm round pegs. The two peg holes go from 1.1 to 1.3 mm.
+- `RV_Disc_D12mm_W5.1mm_P7.5mm_D1.0mm` in `KMLib_Passives_THT`: KiCad 10's varistor footprint with
+  1.0 mm holes in place of 0.8 mm, which can come out at 0.72 mm. For the TDK S10K275 on Slice_RLHT.
+  I have no TDK drawing of the lead on file; I expect 0.8 mm. The pads stay 1.8 mm, a 0.40 mm ring.
+- `TO-220-3_Horizontal_TabDown_D1.3mm` in `KMLib_IC_THT`: KiCad 10's footprint with 1.3 mm lead holes
+  in place of 1.1 mm. Infineon allows the IRLZ34N's lead up to 1.01 x 0.61 mm, 1.18 mm across the
+  corners. The pads stay 1.905 x 2.0 mm, a 0.30 mm ring. For Slice_IAQM.
 - `TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_D1.4mm` and
   `TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal_D1.4mm` in `KMLib_Connectors`: KiCad
   10's footprints with 1.4 mm holes in place of 1.3 mm. Phoenix gives a 0.9 x 0.9 mm pin for the
@@ -362,7 +374,7 @@ grouped by dated development era rather than by version.
 
 ### Changed
 
-- README and `LICENSE-kicad-footprints.md`: 18 footprints in `kmlib-local/` are modified copies of
+- README and `LICENSE-kicad-footprints.md`: 22 footprints in `kmlib-local/` are modified copies of
   KiCad's and stay under CC-BY-SA 4.0 with KiCad's exception for designs. The README said CC0 for
   all but `vendor/`. It names each one, its source and what changed. The licence text is the one that
   comes with KiCad's footprint library.
@@ -405,6 +417,19 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- Three footprints have wider holes: JLC's plated holes can come out 0.08 mm small
+  (jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-24), and their pins then do not go in or
+  barely do. Positions and pad numbers are unchanged.
+  - `03154311010` in `KMLib_Connectors`: pads 1 and G1 from 0.9 to 1.0 mm holes and from 1.4 to 1.5 mm
+    pads, a 0.25 mm ring, 1.04 mm between them. The ground pin is 0.356 x 0.762 mm in the 3D model,
+    0.84 mm across the corners, and a 0.9 mm hole can be 0.82 mm. Slice_AQDO, Slice_AQEC, Slice_AQOR
+    and Slice_AQPH use it.
+  - `1990973` in `KMLib_Connectors`: holes from 1.2 to 1.3 mm. Phoenix gives 1.2 mm for the hole and no
+    pin size. With 0.8 mm square pins, as our 3D model draws them, the corners are 1.13 mm apart and a
+    1.2 mm hole can be 1.12 mm. The pads stay 2.4 mm, a 0.55 mm ring. Slice_HEAT, Slice_IOCT,
+    Slice_RLHT and Slice_VCAC use it.
+  - `MQ-xx_Winsen_6pin` in `KMLib_Sensors`: holes from 1.0 to 1.2 mm, for the 1.0 mm round pins of our
+    3D model. The pads stay 2.0 mm, a 0.40 mm ring. Slice_IAQM uses it.
 - Four footprints had plated part holes with an annular ring under 0.18 mm, the least JLC makes on two
   layers with 1 oz copper; it recommends 0.25 mm (jlcpcb.com/capabilities/pcb-capabilities, read
   2026-12-24). Holes, positions and pad numbers are unchanged.
