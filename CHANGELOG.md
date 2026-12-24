@@ -13,6 +13,12 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `TLV803SDBZR_Supply_Supervisor` in `KMLib_IC_Power`: TI's TLV803S supply supervisor, 2.93 V,
+  for the e-stop of Slice_SERV's servo supply. The reset output is active low and open drain, with
+  no internal pull-up; KiCad's stock `Power_Supervisor` library has no open-drain part in this
+  pinout but Microchip's MCP130, which has a pull-up inside. Pins follow datasheet SBVS157E,
+  "Pin Functions" (TLV803, DBZ): 1 GND, 2 RESET, 3 VDD. The footprint is KiCad's
+  `Package_TO_SOT_SMD:SOT-23`.
 - `ADS7844E_12-bit_ADC` in `KMLib_IC_Analog`: TI's ADS7844 12-bit, 8-channel SPI ADC, for
   Slice_IOAC. Pins follow datasheet SBAS100A, "Pin Descriptions" (SSOP/QSOP-20). The footprint
   is KiCad's `Package_SO:SSOP-20_3.9x8.7mm_P0.635mm`.
