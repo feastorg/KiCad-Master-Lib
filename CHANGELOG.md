@@ -13,6 +13,9 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `ADS7844E_12-bit_ADC` in `KMLib_IC_Analog`: TI's ADS7844 12-bit, 8-channel SPI ADC, for
+  Slice_IOAC. Pins follow datasheet SBAS100A, "Pin Descriptions" (SSOP/QSOP-20). The footprint
+  is KiCad's `Package_SO:SSOP-20_3.9x8.7mm_P0.635mm`.
 - `LM74800QDRRRQ1_Ideal_Diode_Controller` in `KMLib_IC_Power`: TI's LM74800-Q1 controller for two
   back-to-back N-channel MOSFETs, an ideal diode and a load switch in one, for Slice_SERV's
   external servo supply (feastorg/Slice_SERV#2); neither KiCad's stock libraries nor this one
