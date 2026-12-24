@@ -13,6 +13,10 @@ grouped by dated development era rather than by version.
 
 ### Added
 
+- `Abracon_AOTA-B201610S` in `KMLib_Passives_SMD`: Abracon's 2.0 x 1.6 mm inductor, for the core
+  regulator of nano-2354b's RP2354B. It is KiCad 10.0.8's `Inductor_SMD:L_Abracon_AOTA-B201610S`
+  with the same pads, silkscreen and courtyard and no 3D model: the KiCad 10.0.4 image that CI
+  runs does not have that footprint. The part has a marked end, which a board must show itself.
 - `LM74800QDRRRQ1_Ideal_Diode_Controller` in `KMLib_IC_Power`: TI's LM74800-Q1 controller for two
   back-to-back N-channel MOSFETs, an ideal diode and a load switch in one, for Slice_SERV's
   external servo supply (feastorg/Slice_SERV#2); neither KiCad's stock libraries nor this one
