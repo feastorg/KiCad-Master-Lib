@@ -391,7 +391,7 @@
 	)
 	(pad "13" thru_hole oval
 		(at 4.53 -1.02)
-		(size 0.8 2.5)
+		(size 1 2.5)
 		(drill oval 0.5 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -399,7 +399,7 @@
 	)
 	(pad "14" thru_hole oval
 		(at -11.67 -1.02)
-		(size 0.8 2.5)
+		(size 1 2.5)
 		(drill oval 0.5 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)

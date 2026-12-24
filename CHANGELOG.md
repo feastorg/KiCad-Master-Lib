@@ -385,6 +385,18 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- Four footprints had plated part holes with an annular ring under 0.18 mm, the least JLC makes on two
+  layers with 1 oz copper; it recommends 0.25 mm (jlcpcb.com/capabilities/pcb-capabilities, read
+  2026-12-24). Holes, positions and pad numbers are unchanged.
+  - `SAMTEC_SSQ-115-03-T-S` in `KMLib_Connectors`: pads 1.37 to 1.7 mm, ring 0.175 to 0.34 mm, 0.84 mm
+    between pads. can-nano-shield and can-nano-shield-fieldbus use it.
+  - `SSOP_0.65mm_TH_AnnularPad` in `KMLib_Proto`: holes 1 to 4 from 1.3 x 1.9 to 1.4 x 1.9 mm, ring 0.15
+    to 0.20 mm, as holes 5 to 8 already had. Slice_PRTO_SMT_S2L's tracks run 0.23 mm from them, so
+    they are not wider. That board and protokit's project-board-olimex-smt use it.
+  - `25015504-RJ45` in `KMLib_Connectors`: the two shell slots from 0.8 to 1.0 mm wide, ring 0.15 to
+    0.25 mm. I found no board that uses it.
+  - `tht-0.8-thin-bottom` in `KMLib_Proto_Decorators`: the back pad from 1.1 to 1.3 mm, ring 0.15 to
+    0.25 mm. I found no board that uses it.
 - `DWV0008A` and `RDN0011A-MFG` in `KMLib_IC_SMD` printed the texts "Designator170" and
   "Designator46" on the silkscreen, left over from their import. The texts are gone.
 - Pin 1 and polarity marks in five more footprints and their variants. No pads change.
