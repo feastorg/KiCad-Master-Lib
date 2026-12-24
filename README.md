@@ -137,9 +137,12 @@ KiCad's text is in [`LICENSE-kicad-footprints.md`](LICENSE-kicad-footprints.md).
 
 - `Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm`,
   `TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm`,
-  `TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_D1.4mm` and
-  `TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal_D1.4mm`.
-  Changed: the holes, names and descriptions.
+  `TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal_D1.4mm`,
+  `TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal_D1.4mm`,
+  `TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal_D1.2mm`,
+  `TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal_D1.2mm`,
+  `RV_Disc_D12mm_W5.1mm_P7.5mm_D1.0mm` and `TO-220-3_Horizontal_TabDown_D1.3mm`.
+  Changed: the holes, names and descriptions, and on the two-pole MPT the peg holes too.
 - `Arduino_Nano` (KiCad's `Arduino_Nano_WithMountingHoles`) and `Arduino_Nano_Headers` (KiCad's
   `Arduino_Nano`). Changed: the names and 3D models, and the first has no mounting holes.
 - `TO-220-11_P3.4x5.08mm_StaggerOdd_Lead8.45mm_TabDown`. Changed: the 3D model.
@@ -151,6 +154,7 @@ KiCad's text is in [`LICENSE-kicad-footprints.md`](LICENSE-kicad-footprints.md).
   model.
 - `PinHeader_…_P2.54mm_Vertical_RoundPad1.4mm`, 1x01, 1x03, 1x05, 1x08, 1x10 and 2x02
   (`PinHeader_…_P2.54mm_Vertical`). Changed: the pads, name and description, and no silkscreen.
-- `MQ-xx_Winsen_6pin` (`MQ-6`). The pads, courtyard and fabrication layer are KiCad's.
+- `MQ-xx_Winsen_6pin` (`MQ-6`). The pads, courtyard and fabrication layer are KiCad's;
+  the holes are not.
 - `SOIC-16_DualLand_3.9x9.9mm_7.5x10.3mm_P1.27mm` (`SOIC-16W_7.5x10.3mm_P1.27mm`). The silkscreen and
   wide-body outline are KiCad's; the pads are not.
