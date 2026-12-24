@@ -442,6 +442,20 @@
 		(layer "F.Fab")
 		(uuid "7eab60b7-d093-4cba-a9a7-cb365b2afa1b")
 	)
+	(fp_poly
+		(pts
+			(xy -2.8 -1.25)
+			(xy -3.27 -1.59)
+			(xy -3.27 -0.91)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ded75ba1-7e46-562f-b721-5482c3f5466b")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(unlocked yes)
