@@ -17,6 +17,18 @@ grouped by dated development era rather than by version.
   regulator of nano-2354b's RP2354B. It is KiCad 10.0.8's `Inductor_SMD:L_Abracon_AOTA-B201610S`
   with the same pads, silkscreen and courtyard and no 3D model: the KiCad 10.0.4 image that CI
   runs does not have that footprint. The part has a marked end, which a board must show itself.
+- `LM74800QDRRRQ1_Ideal_Diode_Controller` in `KMLib_IC_Power`: TI's LM74800-Q1 controller for two
+  back-to-back N-channel MOSFETs, an ideal diode and a load switch in one, for Slice_SERV's
+  external servo supply (feastorg/Slice_SERV#2); neither KiCad's stock libraries nor this one
+  has an LM7480 symbol. Pins follow datasheet SNOSD95C, Table 6-1 (DRR-12, WSON): 1 DGATE,
+  2 A, 3 VSNS, 4 SW, 5 OV, 6 EN/UVLO, 7 GND, 8 HGATE, 9 OUT, 10 VS, 11 CAP, 12 C, 13 RTN. RTN is
+  the exposed pad and a no-connect pin: tying it to ground defeats the reverse polarity
+  protection (section 10.4). The gate and MOSFET pins sit on the top edge in the order of the
+  two MOSFETs above them. The footprint is KiCad's
+  `Package_SON:WSON-12-1EP_3x3mm_P0.5mm_EP1.5x2.5mm`. Against TI's land pattern DRR0012E its
+  exposed pad is 1.5 mm wide where TI draws 1.3 mm, and its terminal pads are 0.875 mm long
+  where TI draws 0.62 mm; pitch, pad width and exposed pad length are the same, and 0.25 mm
+  stays between the exposed pad and the terminals.
 - `TPS2553DBVR_Current_Limited_Switch` in `KMLib_IC_Power`: TI's TPS2553 current-limited
   power switch in SOT-23-6, for Slice_USBP's port switches (feastorg/Slice_USBP#2); neither
   KiCad's stock libraries nor this one has a TPS2552/3 symbol. Pins follow datasheet
@@ -325,6 +337,14 @@ grouped by dated development era rather than by version.
 
 ### Changed
 
+- `TPS26630PWP_eFuse` in `KMLib_IC_Power` is now `TPS26631PWP_eFuse`: TI makes the TPS26630
+  only in the 24-pin VQFN, and the 20-pin HTSSOP with adjustable OVP is the TPS26631
+  (SLVSE94G, table 5-1). Pins, footprint and graphics are unchanged. Slice_STPC uses the
+  symbol and moves to the new name on its own. (#49)
+- 36 prototyping lands in `KMLib_Proto` carry `exclude_from_pos_files`. They have nothing to
+  place, and KiBot cannot filter a footprint whose reference is blank or has no number, so
+  they went into JLC's placement file: Slice_PRTO_SMT_S2L had 39 there. The seven that take
+  a connector, card socket, header or button keep their attributes.
 - `KMLib_Mounting:Thermal_Pad` is excluded from position files and the BOM: it is a copper
   heatsink land with no part placed on it or bought for it, so pick-and-place, the BOM and
   the case build's part-height check skip it. A board's HS1 symbol needs the same two flags,
@@ -356,6 +376,30 @@ grouped by dated development era rather than by version.
 
 ### Fixed
 
+- 251 pads in 17 `KMLib_Proto` footprints listed `F.SilkS` among their layers, which prints
+  each pad's own shape in silkscreen: `0805_Compact_TH_SquarePad`,
+  `1206_HandSolder_Dual_TH_AnnularPad`, `Grid_TH_SquarePad_4x3_2.54mm`,
+  `Grid_TH_SquarePad_4x4_2.54mm`, `Grid_TH_SquarePad_5x4_2.54mm`, `Hole_TH_2.0mm_Pad3.0mm`,
+  `JTAG_Connector_2x5`, `Mini-B_USB_NOSILK`, `Pad_TH_2.0mm_Square_Drill0.9mm`,
+  `SD_Card_Socket_TFC-WPAPR-08_TH_AnnularPad`, `SOIC_1.27mm_TH_AnnularPad`,
+  `SOT-23-6_TH_AnnularPad`, `SOT89-3_TH_AnnularPad`, `SSOP_0.65mm_TH_AnnularPad`,
+  `Tactile_Button_TH_AnnularPad`, `TQFP_0.50mm_32-100_TH_AnnularPad` and
+  `UEXT-M_Connector_2x5`. A plot that subtracts the mask from silkscreen, as protokit's fab
+  outputs do, clips that shape away at the pad's own mask opening; a plot that does not
+  prints it. KiCad's DRC reports every such pad as `silk_over_copper` on a board with a
+  solder mask minimum web: 905 on protokit's project-board-olimex-smt, above DRC's limit
+  of 199 a type, so a real silkscreen fault could not show (feastorg/protokit#92). Those
+  pads are now on `*.Cu` and `*.Mask` only.
+- `Matrix_PadBetween_Spiked` and `Matrix_CenterPad_Spiked` in `KMLib_Proto`: each was one SMD
+  pad on `*.Cu`, copper on both faces with no hole, which KiCad's DRC flags on every copy as
+  `padstack` ("SMD pad has copper on both sides of the board"). protokit's two-sided matrix
+  boards place 437 to 1213 of them, so the warning sat at DRC's limit of 199 a type and a
+  real padstack fault could not show (feastorg/protokit#92). Each is now two pads numbered
+  "1", one on F.Cu and F.Mask and one on B.Cu and B.Mask, with the same shape. The copper,
+  mask and paste a board plots are unchanged. One behaviour changes: with a net on the pads,
+  KiCad now reports the two faces as unconnected, which is right, as there is no hole to join
+  them; the old `*.Cu` pad joined them. protokit's boards have no nets, so it does not arise
+  there.
 - `1439890` (Phoenix Contact M12 contact carrier) in `KMLib_Connectors`: the 3D model
   offset was (-2.21, -7.26, 8.96) and is now (-1.77, -7.57, 8.5) (#25). The model's pins
   sit at x ±1.768 and y -7.57 / -5.03 / -10.11 and its seating face at z 8.5, so the pins
